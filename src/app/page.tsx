@@ -17,7 +17,7 @@ export default function HomePage() {
       />
 
       <section className="bg-white px-4 py-4 sm:px-6 sm:py-6">
-        <div className="relative isolate mx-auto max-w-[82rem] overflow-hidden rounded-3xl bg-white">
+        <div className="relative isolate mx-auto max-w-[84rem] overflow-hidden rounded-3xl bg-white">
           <Image
             src="/images/majestic-mountain-range.webp"
             alt=""
