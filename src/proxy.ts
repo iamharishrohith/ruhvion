@@ -1,0 +1,52 @@
+import { NextResponse, type NextRequest } from "next/server";
+
+const rateWindowMs = 60_000;
+const maxRequestsPerWindow = 15;
+const ipHits = new Map<string, { count: number; resetAt: number }>();
+
+export function proxy(request: NextRequest) {
+  const response = NextResponse.next();
+
+  // Security headers across all routes
+  response.headers.set("X-Content-Type-Options", "nosniff");
+  response.headers.set("X-Frame-Options", "DENY");
+  response.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  response.headers.set(
+    "Permissions-Policy",
+    "camera=(), microphone=(), geolocation=()"
+  );
+
+  // Sliding-window rate limiting on enquiry submissions
+  if (
+    request.nextUrl.pathname.startsWith("/api/enquiry") &&
+    request.method === "POST"
+  ) {
+    const ip =
+      request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+      "local-client";
+    const now = Date.now();
+    const record = ipHits.get(ip);
+
+    if (!record || now > record.resetAt) {
+      ipHits.set(ip, { count: 1, resetAt: now + rateWindowMs });
+    } else if (record.count >= maxRequestsPerWindow) {
+      return NextResponse.json(
+        {
+          type: "https://ruhvion.com/errors/rate-limited",
+          title: "Too Many Requests",
+          status: 429,
+          detail: "Please wait a minute before sending another enquiry.",
+        },
+        { status: 429 }
+      );
+    } else {
+      record.count += 1;
+    }
+  }
+
+  return response;
+}
+
+export const config = {
+  matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"],
+};

@@ -1,0 +1,19 @@
+# RUHVION
+
+> Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks.
+
+RUHVION is an operating group and engineering practice organized into three core divisions: Ruhvion Holdings, SaaS, AI & Automation, and Media, Marketing, SEO & AEO.
+
+## Core Divisions
+- [Ruhvion Holdings](/holdings): Venture formation, capital allocation, corporate governance, and strategic joint ventures.
+- [SaaS, AI & Automation](/systems): Custom multi-tenant SaaS engineering, applied AI agents, and operational workflow automation.
+- [Media, Marketing, SEO & AEO](/growth): Social media engines, promotional campaigns, technical SEO, Answer Engine Optimization (AEO), GEO, and LLMO.
+
+## Company & Proof
+- [Service Selection Gateway](/services): Interactive overview of all three divisions.
+- [Selected Work](/work): Structured case studies across Holdings, Systems, and Growth.
+- [About & Doctrine](/about): The R-U-H-V-I-ON operating philosophy and group structure.
+- [Global Enquiry Desk](/contact): Direct WhatsApp and Mail enquiry channels.
+
+## Full Context
+- [Full Machine-Readable Documentation](/llms-full.txt)
