@@ -3,38 +3,19 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 
-const SESSION_KEY = "ruhvion_video_splash_seen";
-
 export function SplashGate() {
   const prefersReducedMotion = useReducedMotion() === true;
   const [visible, setVisible] = useState(false);
+  const [playbackBlocked, setPlaybackBlocked] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   const dismiss = useCallback(() => {
-    try {
-      sessionStorage.setItem(SESSION_KEY, "1");
-    } catch {
-      // Ignore storage errors and still dismiss the intro.
-    }
     videoRef.current?.pause();
     setVisible(false);
   }, []);
 
   useEffect(() => {
-    if (prefersReducedMotion) {
-      try {
-        sessionStorage.setItem(SESSION_KEY, "1");
-      } catch {
-        // Ignore storage errors.
-      }
-      return;
-    }
-
-    try {
-      if (sessionStorage.getItem(SESSION_KEY) === "1") return;
-    } catch {
-      // Show the intro when storage is unavailable.
-    }
+    if (prefersReducedMotion) return;
 
     const showTimer = window.setTimeout(() => setVisible(true), 80);
     const fallbackTimer = window.setTimeout(dismiss, 9000);
@@ -50,7 +31,10 @@ export function SplashGate() {
 
     const video = videoRef.current;
     if (video) {
-      video.play().catch(dismiss);
+      video.play().then(
+        () => setPlaybackBlocked(false),
+        () => setPlaybackBlocked(true),
+      );
     }
 
     const onKeyDown = (event: KeyboardEvent) => {
@@ -89,8 +73,25 @@ export function SplashGate() {
             preload="auto"
             aria-hidden="true"
             onEnded={dismiss}
-            onError={dismiss}
+            onError={() => setPlaybackBlocked(true)}
           />
+
+          {playbackBlocked && (
+            <button
+              type="button"
+              onClick={() => {
+                const video = videoRef.current;
+                if (!video) return;
+                video.play().then(
+                  () => setPlaybackBlocked(false),
+                  () => setPlaybackBlocked(true),
+                );
+              }}
+              className="tactile-press fixed bottom-6 left-6 z-10 rounded-full bg-ink px-4 py-2 text-xs font-medium text-white shadow-sm sm:bottom-8 sm:left-8"
+            >
+              Play intro
+            </button>
+          )}
 
           <button
             type="button"

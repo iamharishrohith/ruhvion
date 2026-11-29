@@ -20,7 +20,7 @@ export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b hairline-border bg-paper/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 bg-paper/90 backdrop-blur-md">
       <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-5 px-5 sm:px-8">
         <Link
           href="/"
