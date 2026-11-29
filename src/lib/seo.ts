@@ -12,8 +12,8 @@ export function buildOrganizationJsonLd() {
         logo: {
           "@type": "ImageObject",
           url: `${SITE_CONFIG.url}/images/ruhvion-logo.png`,
-          width: 1600,
-          height: 1126,
+          width: 614,
+          height: 614,
         },
         description:
           "Venture stewardship, SaaS and AI automation, and digital growth services.",

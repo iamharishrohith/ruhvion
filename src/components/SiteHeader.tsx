@@ -28,13 +28,16 @@ export function SiteHeader() {
           aria-label="RUHVION Home"
         >
           <Image
-            src="/images/ruhvion-wordmark.png"
-            alt="RUHVION"
-            width={220}
-            height={54}
+            src="/images/ruhvion-logo.png"
+            alt=""
+            width={48}
+            height={48}
             priority
-            className="h-11 w-auto"
+            className="h-10 w-10 object-contain"
           />
+          <span className="font-serif text-xl font-medium tracking-[0.12em]">
+            RUHVION
+          </span>
         </Link>
 
         <nav

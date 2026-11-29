@@ -14,12 +14,15 @@ export function SiteFooter() {
           <div className="md:col-span-5 space-y-4">
             <Link href="/" className="inline-flex items-center text-ink" aria-label="RUHVION Home">
               <Image
-                src="/images/ruhvion-wordmark.png"
-                alt="RUHVION"
-                width={220}
-                height={54}
-                className="h-11 w-auto"
+                src="/images/ruhvion-logo.png"
+                alt=""
+                width={48}
+                height={48}
+                className="h-10 w-10 object-contain"
               />
+              <span className="font-serif text-xl font-medium tracking-[0.12em]">
+                RUHVION
+              </span>
             </Link>
             <p className="text-sm text-ink-secondary max-w-sm leading-relaxed">
               {SITE_CONFIG.tagline}
