@@ -1,5 +1,7 @@
 # Website image sources
 
+- **Mountain range / homepage hero** — provided by the site owner. Local file: `public/images/majestic-mountain-range.webp`.
+
 All three images are free to use under the Unsplash License. The local versions are cropped for the website; the software infrastructure crop removes background content so no people appear.
 
 - **Holdings / portfolio strategy** — Jakub Żerdzicki, [financial charts and calculator on Unsplash](https://unsplash.com/photos/smartphone-calculator-on-desk-with-financial-charts-behind-ip7GFn5JqX8). Local file: `public/images/venture-portfolio.jpg`.

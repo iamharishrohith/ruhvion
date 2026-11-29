@@ -16,17 +16,16 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
       />
 
-      <section className="relative isolate overflow-hidden bg-paper">
+      <section className="relative isolate overflow-hidden">
         <Image
-          src="/images/saas-ai-workflow.svg"
+          src="/images/majestic-mountain-range.webp"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-[60%_center] max-md:opacity-40"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
         />
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-white via-white/82 via-35% to-white/10 via-65% md:from-white md:via-white/78 md:via-36% md:to-transparent md:via-62%" />
-        <div className="mx-auto grid min-h-[68svh] max-w-7xl items-center gap-8 px-5 pb-14 pt-12 sm:px-8 sm:pb-20 sm:pt-16 md:grid-cols-12 md:gap-10 lg:gap-12 lg:pb-24">
+        <div className="mx-auto grid min-h-[76svh] max-w-7xl items-center gap-8 px-5 pb-14 pt-12 sm:px-8 sm:pb-20 sm:pt-16 md:grid-cols-12 md:gap-10 lg:gap-12 lg:pb-24">
           <div className="md:col-span-8 lg:col-span-7">
             <h1 className="max-w-5xl text-6xl font-semibold leading-[0.96] tracking-[-0.055em] text-ink sm:text-7xl md:text-[clamp(3.5rem,6vw,5rem)] lg:text-[clamp(5rem,7vw,7.5rem)]">
               Move good work forward.
@@ -46,6 +45,14 @@ export default function HomePage() {
               </div>
             </div>
           </div>
+          <blockquote className="max-w-md rounded-3xl border border-white/80 border-l-2 border-l-brass bg-white/92 px-7 py-6 shadow-[0_24px_80px_rgba(15,23,42,0.18)] backdrop-blur-md md:col-span-4 md:col-start-9 md:mb-4 md:justify-self-end lg:col-span-4">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brass">
+              The RUHVION principle
+            </p>
+            <p className="mt-3 text-xl font-medium leading-snug tracking-[-0.02em] text-ink sm:text-2xl">
+              “Trust is earned through the process. Results are the proof.”
+            </p>
+          </blockquote>
         </div>
       </section>
 
