@@ -4,6 +4,7 @@ import { Resend } from "resend";
 import { appendFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
+import { SITE_CONFIG } from "@/lib/ruhvion-data";
 
 const enquirySchema = z
   .object({
@@ -36,7 +37,7 @@ export async function POST(request: Request) {
     if (!parsed.success) {
       return NextResponse.json(
         {
-          type: "https://ruhvion.com/errors/validation",
+          type: `${SITE_CONFIG.url}/errors/validation`,
           title: "Validation Error",
           status: 400,
           trace_id: traceId,
@@ -129,7 +130,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json(
       {
-        type: "https://ruhvion.com/errors/internal",
+        type: `${SITE_CONFIG.url}/errors/internal`,
         title: "Unable to process enquiry",
         status: 500,
         trace_id: traceId,

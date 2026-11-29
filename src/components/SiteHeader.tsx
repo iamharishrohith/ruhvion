@@ -2,9 +2,9 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
-import { RuhvionMonogram } from "./RuhvionMark";
 
 const NAV_LINKS = [
   { href: "/services", label: "All Services" },
@@ -27,10 +27,14 @@ export function SiteHeader() {
           className="tactile-press flex shrink-0 items-center gap-2.5 text-ink"
           aria-label="RUHVION Home"
         >
-          <RuhvionMonogram className="w-7 h-7 text-ink" />
-          <span className="font-serif text-xl tracking-[0.12em] font-medium">
-            RUHVION
-          </span>
+          <Image
+            src="/images/ruhvion-wordmark.png"
+            alt="RUHVION"
+            width={220}
+            height={54}
+            priority
+            className="h-11 w-auto"
+          />
         </Link>
 
         <nav

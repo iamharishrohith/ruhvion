@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { SITE_CONFIG } from "@/lib/ruhvion-data";
 
 const rateWindowMs = 60_000;
 const maxRequestsPerWindow = 15;
@@ -32,7 +33,7 @@ export function proxy(request: NextRequest) {
     } else if (record.count >= maxRequestsPerWindow) {
       return NextResponse.json(
         {
-          type: "https://ruhvion.com/errors/rate-limited",
+          type: `${SITE_CONFIG.url}/errors/rate-limited`,
           title: "Too Many Requests",
           status: 429,
           detail: "Please wait a minute before sending another enquiry.",

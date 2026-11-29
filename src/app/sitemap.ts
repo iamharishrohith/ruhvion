@@ -15,11 +15,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/legal/terms", priority: 0.3, changeFrequency: "yearly" as const },
   ];
 
-  const now = new Date();
-
   return routes.map((route) => ({
     url: `${SITE_CONFIG.url}${route.path}`,
-    lastModified: now,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));

@@ -27,37 +27,28 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "RUHVION | Holdings, SaaS & AI Automation, Growth & AEO",
+    default: "RUHVION | Venture Stewardship, Software & Digital Growth",
     template: "%s | RUHVION",
   },
   description:
-    "Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks. Three divisions: Ruhvion Holdings, SaaS, AI & Automation, and Media, Marketing, SEO & AEO.",
-  keywords: [
-    "RUHVION",
-    "Ruhvion Holdings",
-    "SaaS engineering",
-    "AI automation",
-    "Answer Engine Optimization",
-    "AEO",
-    "GEO",
-    "SEO",
-    "LLMO",
-    "operational networks",
-  ],
+    "RUHVION brings venture stewardship, SaaS and AI automation, and digital growth together, with search and AI discovery services for ambitious teams.",
+  applicationName: "RUHVION",
+  creator: "RUHVION",
+  publisher: "RUHVION",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: SITE_CONFIG.url,
     siteName: "RUHVION",
-    title: "RUHVION | Holdings, SaaS & AI Automation, Growth & AEO",
+    title: "RUHVION | Venture Stewardship, Software & Digital Growth",
     description:
-      "Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks.",
+      "Venture stewardship, SaaS and AI automation, and digital growth services from RUHVION.",
     images: [
       {
-        url: "/images/ruhvion-logo.jpg",
-        width: 1024,
-        height: 768,
-        alt: "RUHVION Calligraphic Emblem and Wordmark",
+        url: "/images/ruhvion-og.png",
+        width: 1200,
+        height: 630,
+        alt: "RUHVION logo",
       },
     ],
   },
@@ -65,8 +56,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "RUHVION",
     description:
-      "Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks.",
-    images: ["/images/ruhvion-logo.jpg"],
+      "Venture stewardship, SaaS and AI automation, and digital growth services from RUHVION.",
+    images: ["/images/ruhvion-og.png"],
   },
   alternates: {
     canonical: SITE_CONFIG.url,

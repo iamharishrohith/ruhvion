@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
-import { FourPointStar, RuhvionMonogram } from "./RuhvionMark";
+import Image from "next/image";
+import { FourPointStar } from "./RuhvionMark";
 import { SITE_CONFIG } from "@/lib/ruhvion-data";
 
 export function SiteFooter() {
@@ -11,11 +12,14 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-20">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-5 space-y-4">
-            <Link href="/" className="inline-flex items-center gap-2.5 text-ink">
-              <RuhvionMonogram className="w-7 h-7" />
-              <span className="font-serif text-xl tracking-[0.12em] font-medium">
-                RUHVION
-              </span>
+            <Link href="/" className="inline-flex items-center text-ink" aria-label="RUHVION Home">
+              <Image
+                src="/images/ruhvion-wordmark.png"
+                alt="RUHVION"
+                width={220}
+                height={54}
+                className="h-11 w-auto"
+              />
             </Link>
             <p className="text-sm text-ink-secondary max-w-sm leading-relaxed">
               {SITE_CONFIG.tagline}

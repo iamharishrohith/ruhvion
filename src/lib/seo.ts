@@ -9,9 +9,34 @@ export function buildOrganizationJsonLd() {
         "@id": `${SITE_CONFIG.url}/#organization`,
         name: SITE_CONFIG.name,
         url: SITE_CONFIG.url,
-        logo: `${SITE_CONFIG.url}/images/ruhvion-logo.jpg`,
-        description: SITE_CONFIG.tagline,
+        logo: {
+          "@type": "ImageObject",
+          url: `${SITE_CONFIG.url}/images/ruhvion-logo.png`,
+          width: 1600,
+          height: 1126,
+        },
+        description:
+          "Venture stewardship, SaaS and AI automation, and digital growth services.",
         email: SITE_CONFIG.contactEmail,
+        telephone: `+${SITE_CONFIG.whatsappNumber}`,
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "business enquiries",
+          telephone: `+${SITE_CONFIG.whatsappNumber}`,
+          email: SITE_CONFIG.contactEmail,
+          availableLanguage: ["English"],
+        },
+        knowsAbout: [
+          "Venture stewardship",
+          "SaaS engineering",
+          "AI automation",
+          "Search Engine Optimization (SEO)",
+          "Answer Engine Optimization (AEO)",
+          "Generative Engine Optimization (GEO)",
+          "AI Optimization (AIO)",
+          "Search Experience Optimization (SXO)",
+          "Large Language Model Optimization (LLMO)",
+        ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "RUHVION Divisions",
@@ -32,7 +57,8 @@ export function buildOrganizationJsonLd() {
         "@id": `${SITE_CONFIG.url}/#website`,
         url: SITE_CONFIG.url,
         name: SITE_CONFIG.name,
-        description: SITE_CONFIG.tagline,
+        description:
+          "Venture stewardship, SaaS and AI automation, and digital growth services.",
         publisher: {
           "@id": `${SITE_CONFIG.url}/#organization`,
         },

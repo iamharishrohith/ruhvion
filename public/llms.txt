@@ -1,19 +1,18 @@
 # RUHVION
 
-> Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks.
+> Venture stewardship, practical software, and digital growth for teams building what comes next.
 
-RUHVION is an operating group and engineering practice organized into three core divisions: Ruhvion Holdings, SaaS, AI & Automation, and Media, Marketing, SEO & AEO.
+RUHVION is an operating group with three divisions: Ruhvion Holdings, SaaS, AI & Automation, and Media, Marketing, SEO & AEO.
 
-## Core Divisions
-- [Ruhvion Holdings](/holdings): Venture formation, capital allocation, corporate governance, and strategic joint ventures.
-- [SaaS, AI & Automation](/systems): Custom multi-tenant SaaS engineering, applied AI agents, and operational workflow automation.
-- [Media, Marketing, SEO & AEO](/growth): Social media engines, promotional campaigns, technical SEO, Answer Engine Optimization (AEO), GEO, and LLMO.
+## Divisions
+- [Ruhvion Holdings](https://ruhviongroups.com/holdings): Venture formation, capital allocation, governance, and strategic partnerships.
+- [SaaS, AI & Automation](https://ruhviongroups.com/systems): Custom SaaS platforms, applied AI systems, and operational workflow automation.
+- [Media, Marketing, SEO & AEO](https://ruhviongroups.com/growth): Social media, paid campaigns, technical SEO, AEO, GEO, AIO, SXO, and LLMO.
 
-## Company & Proof
-- [Service Selection Gateway](/services): Interactive overview of all three divisions.
-- [Selected Work](/work): Structured case studies across Holdings, Systems, and Growth.
-- [About & Doctrine](/about): The R-U-H-V-I-ON operating philosophy and group structure.
-- [Global Enquiry Desk](/contact): Direct WhatsApp and Mail enquiry channels.
-
-## Full Context
-- [Full Machine-Readable Documentation](/llms-full.txt)
+## Company
+- [Services](https://ruhviongroups.com/services)
+- [Selected work](https://ruhviongroups.com/work)
+- [About RUHVION](https://ruhviongroups.com/about)
+- [Contact](https://ruhviongroups.com/contact)
+- [Sitemap](https://ruhviongroups.com/sitemap.xml)
+- [Full machine-readable reference](https://ruhviongroups.com/llms-full.txt)

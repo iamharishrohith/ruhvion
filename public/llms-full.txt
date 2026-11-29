@@ -1,28 +1,38 @@
-# RUHVION — Full Operational Reference
+# RUHVION — Company reference
 
-Tagline: Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks.
+Website: https://ruhviongroups.com
+Contact: hello@ruhvion.com
 
-## Acronym Doctrine (R · U · H · V · I · ON)
-- **R — Redefining:** Replacing fragmented legacy workflows with unified operational standards.
-- **U — Utility:** Every venture, software system, and campaign is measured by practical usefulness.
-- **H — Human-Centric:** Interfaces and governance built around human clarity rather than algorithmic noise.
-- **V — Vision:** Long-horizon capital allocation and durable market positioning.
-- **I — Intelligence:** Applied AI systems, structured data pipelines, and Answer Engine authority.
-- **ON — Operational Networks:** Connected distribution, multi-channel visibility, and resilient infrastructure.
+RUHVION is an operating group organized into three divisions. It provides venture stewardship, software engineering, AI automation, and digital growth services. Descriptions below explain the services offered; rankings, citations, recommendations, or business outcomes are not guaranteed.
 
-## Division 01: Ruhvion Holdings (/holdings)
-Ruhvion Holdings is the parent corporate division responsible for venture formation, strategic capital allocation, executive governance, and cross-border joint ventures.
-Deliverables: Venture structuring, portfolio governance, IP stewardship, strategic partnerships.
+## 1. Ruhvion Holdings
+Page: https://ruhviongroups.com/holdings
 
-## Division 02: SaaS, AI & Automation (/systems)
-Designs and ships custom multi-tenant SaaS platforms, schema-enforced AI agents, RAG pipelines, and API-driven CRM/ERP workflow automation.
-Deliverables: Full-stack web platforms, AI copilots with eval harnesses, webhook orchestration, systems integration.
+Venture formation, strategic capital allocation, executive governance, portfolio operations, and strategic partnerships.
 
-## Division 03: Media, Marketing, SEO & AEO (/growth)
-Executes social media management, paid promotions, technical SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and Large Language Model Optimization (LLMO).
-Deliverables: Core Web Vitals optimization, JSON-LD knowledge graphs, llms.txt indexing, executive social positioning, conversion-focused SXO landing systems.
+## 2. SaaS, AI & Automation
+Page: https://ruhviongroups.com/systems
 
-## Enquiry Channels
-Every page provides two direct enquiry methods:
-1. WhatsApp Direct Desk (context-aware pre-filled division brief)
-2. Direct Mail Brief (structured scope submission via /api/enquiry or mailto)
+Custom multi-tenant SaaS platforms, applied AI agents, retrieval-augmented generation (RAG) systems, API integrations, and workflow automation for commercial teams.
+
+## 3. Media, Marketing, SEO & AEO
+Page: https://ruhviongroups.com/growth
+
+Social media management, paid campaigns, technical SEO, and discovery-focused content and site improvements.
+
+### Search and AI discovery terms
+- SEO: Search Engine Optimization, improving relevance, crawlability, and presentation in traditional search.
+- AEO: Answer Engine Optimization, structuring useful information so answer systems can interpret it.
+- GEO: Generative Engine Optimization, improving the clarity and consistency of information presented to generative systems.
+- AIO: AI Optimization, a broad practice of improving how a business and its information are represented across AI-driven discovery surfaces.
+- SXO: Search Experience Optimization, combining search visibility with a useful, accessible website experience.
+- LLMO: Large Language Model Optimization, making public business information clear, consistent, and machine-readable for language model systems.
+
+These are service areas, not platform ranking factors or guarantees. Search and AI products control their own crawling, indexing, selection, and response behavior.
+
+## Company pages
+- Services: https://ruhviongroups.com/services
+- Selected work: https://ruhviongroups.com/work
+- About: https://ruhviongroups.com/about
+- Contact: https://ruhviongroups.com/contact
+- Sitemap: https://ruhviongroups.com/sitemap.xml

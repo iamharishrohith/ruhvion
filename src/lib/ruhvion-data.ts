@@ -58,7 +58,7 @@ export const SITE_CONFIG = {
   name: "RUHVION",
   tagline:
     "Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://ruhvion.com",
+  url: "https://ruhviongroups.com",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "971566582382",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@ruhvion.com",
   responseSla: "Within 4 business hours",
@@ -282,12 +282,12 @@ export const DIVISIONS: DivisionDetail[] = [
     slug: "/growth",
     name: "Media, Marketing, SEO & AEO",
     shortTitle: "Growth",
-    subtitle: "Social Media, Promotions, SEO, AEO, GEO & LLMO",
+    subtitle: "Social Media, Promotions, SEO, AEO, GEO, AIO, SXO & LLMO",
     headline: "Visibility engineered for search and answer engines.",
     summary:
-      "Full-spectrum digital growth combining social media engines, targeted promotions, technical SEO, and Answer Engine Optimization (AEO).",
+      "RUHVION combines social media, paid campaigns, technical SEO, and search experience improvements to help businesses improve their digital visibility.",
     directAnswer:
-      "RUHVION's Growth division executes social media management, paid promotions, technical SEO, AEO, GEO, and LLMO so brands rank in search results and get cited by AI assistants.",
+      "RUHVION's Growth division combines Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), Search Experience Optimization (SXO), and Large Language Model Optimization (LLMO) with social media and paid campaigns.",
     mandate:
       "Compounding organic authority across Google, social feeds, ChatGPT, Gemini, and Perplexity.",
     image: "/images/digital-analytics.jpg",
@@ -295,7 +295,7 @@ export const DIVISIONS: DivisionDetail[] = [
       "Laptop screen showing social media performance metrics and analytics charts",
     deliverables: [
       "Technical SEO, site architecture & schema graphs",
-      "AEO, GEO & LLMO for AI citation & brand recall",
+      "SEO, AEO, GEO, AIO & LLMO content and technical foundations",
       "Social media systems & high-intent promotional campaigns",
     ],
     engagementModel: "Monthly Growth Retainer / Launch Campaign",
@@ -307,8 +307,8 @@ export const DIVISIONS: DivisionDetail[] = [
         cadence: "Monthly",
       },
       {
-        capability: "AEO, GEO & LLMO",
-        deliverable: "JSON-LD entity graphs, llms.txt, direct-answer content & AI citation tracking",
+        capability: "AEO, GEO, AIO & LLMO",
+        deliverable: "Structured data, clear answer content, entity consistency & AI visibility monitoring",
         engagement: "Specialized Sprint",
         cadence: "4 to 8 weeks",
       },
@@ -346,12 +346,17 @@ export const DIVISIONS: DivisionDetail[] = [
       {
         question: "What is the difference between SEO, AEO, and GEO?",
         answer:
-          "SEO optimizes pages to rank in traditional search engine links. AEO (Answer Engine Optimization) structures content for direct extracted answers, while GEO (Generative Engine Optimization) builds entity authority so AI systems cite your brand in synthesized responses.",
+          "SEO improves a site's eligibility and relevance in traditional search. AEO (Answer Engine Optimization) makes useful answers easier to understand, while GEO (Generative Engine Optimization) focuses on clear, consistent information that generative systems can interpret. Outcomes depend on each platform's systems.",
       },
       {
         question: "Why does LLMO matter for modern businesses?",
         answer:
-          "LLMO (Large Language Model Optimization) ensures machine-readable files like llms.txt and clean semantic HTML accurately represent your services when AI assistants evaluate or recommend vendors.",
+          "LLMO (Large Language Model Optimization) is the practice of making a brand's public information clear, consistent, and machine-readable. It can support understanding by language models, but cannot guarantee inclusion or recommendations.",
+      },
+      {
+        question: "What do AIO and SXO mean?",
+        answer:
+          "AIO (AI Optimization) improves how clearly a business and its information are represented across AI-driven discovery surfaces. SXO (Search Experience Optimization) combines search visibility with a useful, accessible page experience that helps visitors find and act on information.",
       },
       {
         question: "Do you handle both organic social media and paid promotions?",
