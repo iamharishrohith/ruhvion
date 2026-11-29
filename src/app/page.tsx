@@ -17,7 +17,7 @@ export default function HomePage() {
       />
 
       <section className="bg-white px-4 py-4 sm:px-6 sm:py-6">
-        <div className="relative isolate mx-auto max-w-7xl overflow-hidden rounded-3xl bg-white">
+        <div className="relative isolate mx-auto max-w-[82rem] overflow-hidden rounded-3xl bg-white">
           <Image
             src="/images/majestic-mountain-range.webp"
             alt=""
@@ -29,7 +29,7 @@ export default function HomePage() {
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-white/72 via-white/42 via-55% to-transparent to-90%" />
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_right,#fff_0%,transparent_6%,transparent_94%,#fff_100%)]" />
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_bottom,#fff_0%,transparent_6%,transparent_94%,#fff_100%)]" />
-          <div className="mx-auto grid items-center gap-8 px-6 py-16 sm:px-8 md:grid-cols-12 md:gap-10 md:py-20 lg:gap-12 lg:px-12">
+          <div className="mx-auto grid items-center gap-8 px-6 py-24 sm:px-8 md:grid-cols-12 md:gap-10 md:py-28 lg:gap-12 lg:px-12">
             <div className="md:col-span-8 lg:col-span-7">
               <h1 className="max-w-5xl text-6xl font-semibold leading-[0.96] tracking-[-0.055em] text-ink sm:text-7xl md:text-[clamp(3.5rem,6vw,5rem)] lg:text-[clamp(5rem,7vw,7.5rem)]">
                 Move good work forward.
