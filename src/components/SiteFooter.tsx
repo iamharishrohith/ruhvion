@@ -43,12 +43,12 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/systems" className="hover:text-ink transition-colors">
-                  SaaS, AI &amp; Automation
+                  Tech, Engineering &amp; Modern SEO
                 </Link>
               </li>
               <li>
                 <Link href="/growth" className="hover:text-ink transition-colors">
-                  Media, SEO &amp; AEO
+                  Media &amp; Marketing
                 </Link>
               </li>
             </ul>

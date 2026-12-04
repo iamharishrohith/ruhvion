@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-on-surface": "#eff1f3", "on-secondary-fixed": "#00201d", "on-primary-container": "#7587a7", "primary-container": "#0b1f3a", "surface-bright": "#f7f9fb", "on-tertiary": "#ffffff", "error": "#ba1a1a", "surface-container-highest": "#e0e3e5", "error-container": "#ffdad6", "on-error-container": "#93000a", "on-secondary-container": "#006f66", "secondary": "#006a61", "surface-container-low": "#f2f4f6", "on-secondary-fixed-variant": "#005049", "on-background": "#191c1e", "on-surface-variant": "#44474d", "secondary-fixed": "#89f5e7", "surface-tint": "#4d5f7d", "on-tertiary-fixed": "#121e1c", "inverse-surface": "#2d3133", "tertiary-fixed-dim": "#bcc9c6", "surface": "#f7f9fb", "surface-container": "#eceef0", "surface-container-high": "#e6e8ea", "tertiary-fixed": "#d8e5e2", "tertiary-container": "#162120", "secondary-container": "#86f2e4", "background": "#f7f9fb", "on-primary-fixed": "#071c36", "on-tertiary-container": "#7d8987", "surface-dim": "#d8dadc", "on-tertiary-fixed-variant": "#3d4947", "surface-container-lowest": "#ffffff", "on-primary-fixed-variant": "#364764", "surface-variant": "#e0e3e5", "inverse-primary": "#b5c7ea", "outline": "#75777e", "primary": "#000615", "on-primary": "#ffffff", "primary-fixed-dim": "#b5c7ea", "on-secondary": "#ffffff", "primary-fixed": "#d6e3ff", "on-surface": "#191c1e", "outline-variant": "#c4c6ce", "on-error": "#ffffff", "secondary-fixed-dim": "#6bd8cb", "tertiary": "#010807" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-lg": "1.25rem", "space-md": "1rem", "gutter-mobile": "1rem", "space-xl": "1.5rem", "margin-mobile": "1rem", "gutter": "1.5rem", "margin": "2rem", "space-xs": "0.25rem", "space-sm": "0.5rem" }, fontFamily: { "display-lg-mobile": ["Plus Jakarta Sans"], "label-md": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-md": ["Inter"], "tabular-figure": ["Inter"], "label-lg": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "title-md": ["Inter"] }, fontSize: { "display-lg-mobile": ["1.75rem", { lineHeight: "2.25rem", letterSpacing: "-0.02em", fontWeight: "600" }], "label-md": ["0.75rem", { lineHeight: "1rem", letterSpacing: "0.02em", fontWeight: "500" }], "headline-md": ["1.25rem", { lineHeight: "1.75rem", letterSpacing: "-0.015em", fontWeight: "600" }], "body-sm": ["0.8125rem", { lineHeight: "1.25rem", fontWeight: "400" }], "display-lg": ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.025em", fontWeight: "600" }], "label-sm": ["0.6875rem", { lineHeight: "0.875rem", letterSpacing: "0.04em", fontWeight: "600" }], "body-md": ["0.875rem", { lineHeight: "1.375rem", fontWeight: "400" }], "tabular-figure": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0em", fontWeight: "500" }], "label-lg": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "500" }], "headline-sm": ["1.125rem", { lineHeight: "1.5rem", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["1.5rem", { lineHeight: "2rem", letterSpacing: "-0.02em", fontWeight: "600" }], "body-lg": ["1rem", { lineHeight: "1.5rem", fontWeight: "400" }], "title-md": ["1rem", { lineHeight: "1.5rem", letterSpacing: "-0.01em", fontWeight: "500" }] } } } };</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; min-height: 100%; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; } .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 350, 'GRAD' 0, 'opsz' 24; font-size: 22px; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="EMARA Connect Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA5APYzAvUM0U9S-GnTLFDvfDXHqvMq1QdJhNEEKnqXbIFXZfzStRUqB8HbrA6T6sk714JYqX0TdSJZZ23iIIToSg5ZYTJ7IQyrdl4cdjuWv4Ds6B32vRTHaEy9xiIp2qPUgq3t82tBZBzBUr5rFIr7BtzmvLksOYWsQPlDfkv22P43UQMCptnlZs-_4IWzuv2694_b-E6n_5EEgBboRW3kfXso7jHZra1805w7JALo0A"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-tight tracking-tight">EMARA</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Connect</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin-mobile space-y-space-md pb-8">
+<!-- Top Governance Context & Executive Header -->
+<section class="flex flex-col pt-2 space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm tracking-widest uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+        Governance Dispatch · Real-Time Alerts
+      </div>
+<div class="flex items-center gap-1">
+<button aria-label="Mark all as read" class="flex items-center gap-1 px-2.5 py-1 rounded text-secondary hover:text-on-secondary-container transition-colors font-label-md text-label-md" id="markReadBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">done_all</span>
+          Mark All Read
+        </button>
+<button aria-label="Notification Delivery Preferences" class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+</div>
+<div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Notifications &amp; Bulletins</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Statutory triggers, investment milestones &amp; executive announcements</p>
+</div>
+</section>
+<!-- Urgent / High-Priority Executive Bulletin (Obsidian Navy Card) -->
+<section class="rounded-xl bg-primary-container text-on-primary p-space-md shadow-sm relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-secondary/10 pointer-events-none blur-2xl"></div>
+<div class="flex flex-col space-y-space-sm relative z-10">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-error-container/20 text-error-container font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+          Statutory Resolution · Quorum Required
+        </span>
+<span class="font-label-sm text-label-sm text-on-primary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 15m ago
+        </span>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-white tracking-tight flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">campaign</span>
+          Urgent Board Announcement · All Shareholders
+        </h2>
+<p class="font-body-sm text-body-sm text-surface-container-highest/90 leading-relaxed">
+          Special Resolution <strong class="text-white font-medium">#RES-2026-08</strong> (UZDPART Capital Allocation) voting closes in 24 hours. Cast statutory vote prior to registry lockdown.
+        </p>
+</div>
+<!-- Scope Indicator Pill -->
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-lowest/10 text-on-primary">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">hub</span>
+<span class="font-label-sm text-label-sm text-surface-variant leading-tight truncate">
+          Broadcast: All 20 Shareholders (Tier-1 Omnichannel: Push, In-App, WhatsApp, Email)
+        </span>
+</div>
+<!-- Action Cluster -->
+<div class="flex items-center gap-space-sm pt-1">
+<button class="flex-1 h-10 px-4 rounded-lg bg-secondary text-on-primary font-label-lg text-label-lg font-semibold flex items-center justify-center gap-1.5 shadow-sm active:scale-[0.99] transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]">how_to_vote</span>
+          Review &amp; Vote Now
+        </button>
+<button class="h-10 px-3.5 rounded-lg bg-surface-container-lowest/15 hover:bg-surface-container-lowest/25 text-white font-label-md text-label-md flex items-center justify-center transition-colors" type="button">
+          Acknowledge
+        </button>
+</div>
+</div>
+</section>
+<!-- Multi-Channel Delivery Preferences (Collapsible Accordion Strip) -->
+<section class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md space-y-space-sm">
+<div class="flex items-center justify-between cursor-pointer" onclick="document.getElementById('prefBody').classList.toggle('hidden'); document.getElementById('prefChevron').classList.toggle('rotate-180');">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">security</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-primary">Delivery Matrix: Tariq Al-Mansoor (EMR-004)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 Channels Active &amp; Reconciled</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform text-[20px]" id="prefChevron">expand_more</span>
+</div>
+<div class="space-y-space-xs pt-1" id="prefBody">
+<div class="grid grid-cols-2 gap-2">
+<div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">notifications_active</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-semibold text-primary truncate">Push: Active</span>
+<span class="text-[10px] text-on-surface-variant truncate">Instant Sovereign Alert</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">bolt</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-semibold text-primary truncate">In-App: Realtime</span>
+<span class="text-[10px] text-on-surface-variant truncate">Maker-Checker Feed</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">chat</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-semibold text-primary truncate">WhatsApp</span>
+<span class="text-[10px] text-on-surface-variant truncate">+971 50 ••• 8829</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">mail</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-semibold text-primary truncate">Secure Email</span>
+<span class="text-[10px] text-on-surface-variant truncate">tariq@•••.ae</span>
+</div>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant pt-1 italic">
+        Board broadcasts dispatched across selected shareholder tiers or targeted individual accounts.
+      </p>
+</div>
+</section>
+<!-- Horizontal Scrollable Filter Tabs -->
+<section class="flex gap-2 overflow-x-auto no-scrollbar py-0.5">
+<button class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md font-medium whitespace-nowrap shadow-sm" type="button">
+      All (5 Unread)
+    </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label-md text-label-md font-medium whitespace-nowrap transition-colors" type="button">
+      Contributions &amp; Escrow (2)
+    </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label-md text-label-md font-medium whitespace-nowrap transition-colors" type="button">
+      Governance &amp; Voting (1)
+    </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label-md text-label-md font-medium whitespace-nowrap transition-colors" type="button">
+      Investments &amp; Profit (1)
+    </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-primary font-label-md text-label-md font-medium whitespace-nowrap transition-colors" type="button">
+      Announcements (1)
+    </button>
+</section>
+<!-- Section: Today Feed -->
+<section class="space-y-space-sm">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant uppercase tracking-wider">Today</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">3 updates</span>
+</div>
+<!-- Feed Item 1: Contribution Reminder (3 Days Prior) -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col space-y-space-xs relative overflow-hidden transition-all hover:shadow-md">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary"></div>
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">account_balance_wallet</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Capital Mandate</span>
+<span class="font-title-md text-title-md font-semibold text-primary">December Contribution Call Approaching</span>
+</div>
+</div>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0 mt-1" title="Unread"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-10">
+        Monthly installment of <span class="font-tabular-figure text-tabular-figure text-primary font-semibold">AED 10,000.00</span> is due on 30 Dec 2026. Escrow destination: ENBD Account #8201.
+      </p>
+<div class="pl-10 flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary">alarm</span>
+          Trigger: 3 days before due date
+        </div>
+<button class="h-8 px-3 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">upload_file</span>
+          Upload Receipt / Pay
+        </button>
+</div>
+<div class="pl-10 flex items-center justify-between pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span>Dispatched via Push &amp; In-App</span>
+<span class="font-tabular-figure text-tabular-figure">10:45 AM</span>
+</div>
+</article>
+<!-- Feed Item 2: Payment Confirmation (Board Verified) -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col space-y-space-xs relative overflow-hidden">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Escrow Reconciled</span>
+<span class="font-title-md text-title-md font-semibold text-primary">November Partial Contribution Cleared</span>
+</div>
+</div>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0 mt-1" title="Unread"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-10">
+        Wire slip <span class="font-mono text-primary text-label-sm">#FT26291</span> (<span class="font-tabular-figure text-tabular-figure text-primary font-semibold">AED 5,000.00</span>) verified and posted to sovereign ledger by Board Custodian (Maker-Checker approved).
+      </p>
+<div class="pl-10 flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary">rule</span>
+          Trigger: After board verification
+        </div>
+<button class="h-8 px-3 rounded-lg bg-surface-container-high text-primary font-label-sm text-label-sm font-medium flex items-center gap-1 hover:bg-surface-container-highest transition-colors" type="button">
+<span class="material-symbols-outlined text-[14px]">receipt_long</span>
+          View Voucher PDF
+        </button>
+</div>
+<div class="pl-10 flex items-center justify-between pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span>Delivered via WhatsApp &amp; In-App</span>
+<span class="font-tabular-figure text-tabular-figure">2 hrs ago</span>
+</div>
+</article>
+<!-- Feed Item 3: New Voting Open -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col space-y-space-xs relative overflow-hidden">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">how_to_vote</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Digital Governance</span>
+<span class="font-title-md text-title-md font-semibold text-primary">New Special Resolution #RES-2026-08 Live</span>
+</div>
+</div>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0 mt-1" title="Unread"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-10">
+        UZDPART Industrial LLC Tranche Expansion allocation open for shareholder ratification. Your voting weight: <strong class="text-primary font-semibold">5.0%</strong>.
+      </p>
+<div class="pl-10 flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary">gavel</span>
+          Trigger: When voting opens
+        </div>
+<button class="h-8 px-3 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">ballot</span>
+          Open Ballot
+        </button>
+</div>
+<div class="pl-10 flex items-center justify-between pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span>Push &amp; Email Omnichannel</span>
+<span class="font-tabular-figure text-tabular-figure">4 hrs ago</span>
+</div>
+</article>
+</section>
+<!-- Section: Earlier this Week Feed -->
+<section class="space-y-space-sm pt-2">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant uppercase tracking-wider">Earlier this Week</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 archived</span>
+</div>
+<!-- Feed Item 4: Profit Distribution Confirmed -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col space-y-space-xs relative overflow-hidden opacity-95">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Returns &amp; Dividends</span>
+<span class="font-title-md text-title-md font-semibold text-primary">Q3 2026 Sovereign Dividend Cleared</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Read</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-10">
+<span class="font-tabular-figure text-tabular-figure text-primary font-semibold">AED 18,536.50</span> disbursed to your Emirates NBD account ending in **4902. Tax statement voucher generated.
+      </p>
+<div class="pl-10 flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-on-surface-variant">payments</span>
+          Trigger: When payout is confirmed
+        </div>
+<button class="h-8 px-3 rounded-lg bg-surface-container-high text-primary font-label-sm text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">download</span>
+          Download Statement
+        </button>
+</div>
+<div class="pl-10 flex items-center justify-between pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span>Dispatched via SMS &amp; Portal</span>
+<span class="font-tabular-figure text-tabular-figure">3 days ago</span>
+</div>
+</article>
+<!-- Feed Item 5: General Meeting Reminder -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col space-y-space-xs relative overflow-hidden opacity-95">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Corporate Assembly</span>
+<span class="font-title-md text-title-md font-semibold text-primary">Monthly General Meeting (MGM) Reminder</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Read</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-10">
+        Meeting rescheduled to Sunday, 06 Dec at 10:30 AM (Executive Boardroom, DIFC Gate 4). Quorum currently registered at <strong class="text-primary font-semibold">70%</strong>.
+      </p>
+<div class="pl-10 flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-on-surface-variant">event_repeat</span>
+          Trigger: 7 days, 1 day &amp; 2h before
+        </div>
+<button class="h-8 px-3 rounded-lg bg-surface-container-high text-primary font-label-sm text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">edit_calendar</span>
+          Update RSVP
+        </button>
+</div>
+<div class="pl-10 flex items-center justify-between pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span>Calendar Sync &amp; Push</span>
+<span class="font-tabular-figure text-tabular-figure">4 days ago</span>
+</div>
+</article>
+<!-- Feed Item 6: Investment Update Published -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col space-y-space-xs relative overflow-hidden opacity-95">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">factory</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Portfolio Due Diligence</span>
+<span class="font-title-md text-title-md font-semibold text-primary">UZDPART Ltd Q3 Operational Progress Released</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Read</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-10">
+        Facility operational at <strong class="text-primary font-semibold">92% capacity</strong>. Principal recovery tranche #2 of <span class="font-tabular-figure text-tabular-figure text-primary font-semibold">AED 250,000.00</span> confirmed.
+      </p>
+<div class="pl-10 flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-on-surface-variant">menu_book</span>
+          Trigger: When published by board
+        </div>
+<button class="h-8 px-3 rounded-lg bg-surface-container-high text-primary font-label-sm text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">visibility</span>
+          Read Brief
+        </button>
+</div>
+<div class="pl-10 flex items-center justify-between pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span>Dispatched via Secure In-App</span>
+<span class="font-tabular-figure text-tabular-figure">5 days ago</span>
+</div>
+</article>
+<!-- Feed Item 7: Query Response from Board Secretary -->
+<article class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col space-y-space-xs relative overflow-hidden opacity-95">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Help Desk &amp; Secretariat</span>
+<span class="font-title-md text-title-md font-semibold text-primary">Ticket #TKT-104: Share Certificate Answered</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Read</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-10">
+        Corporate Secretary attached certified copy of updated share allotment register with ministerial attestation.
+      </p>
+<div class="pl-10 flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px] text-on-surface-variant">forum</span>
+          Trigger: When board responds
+        </div>
+<button class="h-8 px-3 rounded-lg bg-surface-container-high text-primary font-label-sm text-label-sm font-medium flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">chat_bubble_outline</span>
+          View Thread
+        </button>
+</div>
+<div class="pl-10 flex items-center justify-between pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span>Email &amp; In-App Notification</span>
+<span class="font-tabular-figure text-tabular-figure">6 days ago</span>
+</div>
+</article>
+</section>
+<!-- Statutory & Automated Trigger Protocols Matrix (Governance Standard) -->
+<section class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md space-y-space-sm mt-4">
+<div class="flex items-center justify-between cursor-pointer" onclick="document.getElementById('matrixBody').classList.toggle('hidden'); document.getElementById('matrixChevron').classList.toggle('rotate-180');">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">account_tree</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary">Statutory &amp; Automated Trigger Protocols</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Swiss Custody Governance Matrix · v4.2</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform text-[20px]" id="matrixChevron">expand_more</span>
+</div>
+<!-- Matrix Target Tag -->
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">group_work</span>
+      Targeting Matrix: All Shareholders | Custom Tier Cohort | Individual Member
+    </div>
+<div class="space-y-space-xs pt-2" id="matrixBody">
+<div class="rounded-lg bg-surface-container-low p-space-sm space-y-2 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">Monthly Contribution Call</span>
+<span class="font-tabular-figure text-label-sm text-right">7 days before due date</span>
+</div>
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">Contribution Reminder</span>
+<span class="font-tabular-figure text-label-sm text-right">3 days before due date</span>
+</div>
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">Payment Due Notice</span>
+<span class="font-tabular-figure text-label-sm text-right">On due date (00:01 GST)</span>
+</div>
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">Outstanding Capital Escalation</span>
+<span class="font-tabular-figure text-label-sm text-right">+24h after due date</span>
+</div>
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">Payment Verification</span>
+<span class="font-tabular-figure text-label-sm text-right">Board Maker-Checker Signed</span>
+</div>
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">General Assembly (MGM)</span>
+<span class="font-tabular-figure text-label-sm text-right">7d, 24h &amp; 2h countdown</span>
+</div>
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">New Resolution / Voting Call</span>
+<span class="font-tabular-figure text-label-sm text-right">At rollout &amp; 24h before close</span>
+</div>
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">Profit Disbursement Voucher</span>
+<span class="font-tabular-figure text-label-sm text-right">Instant payout settlement</span>
+</div>
+<div class="flex items-start justify-between py-1 border-b border-surface-container gap-2">
+<span class="font-medium text-primary">Due Diligence &amp; Portco Brief</span>
+<span class="font-tabular-figure text-label-sm text-right">Instant upon board sign-off</span>
+</div>
+<div class="flex items-start justify-between py-1 gap-2">
+<span class="font-medium text-primary">Secretariat Inquiries</span>
+<span class="font-tabular-figure text-label-sm text-right">Upon corporate reply</span>
+</div>
+</div>
+<div class="text-[11px] text-on-surface-variant flex items-center justify-between pt-1">
+<span>Sovereign Ledger Audit Trail Enabled</span>
+<span class="font-mono">SYS-TRIGGER-2026-v4</span>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Ensure the bottom navigation sets "Alerts" tab as visually active
+  (function setActiveNav() {
+    const alertNav = document.querySelector('nav a[data-path="alerts"]');
+    if (alertNav) {
+      document.querySelectorAll('nav a').forEach(el => {
+        el.classList.remove('text-secondary', 'font-semibold');
+        el.classList.add('text-on-surface-variant');
+      });
+      alertNav.classList.remove('text-on-surface-variant');
+      alertNav.classList.add('text-secondary', 'font-semibold');
+      const icon = alertNav.querySelector('.material-symbols-outlined');
+      if (icon) {
+        icon.style.fontVariationSettings = "'FILL' 1, 'wght' 400";
+      }
+    }
+  })();
+
+  // Micro-interaction for Mark All Read
+  document.getElementById('markReadBtn')?.addEventListener('click', function() {
+    document.querySelectorAll('.animate-pulse, article span[title="Unread"]').forEach(el => {
+      el.remove();
+    });
+    this.innerHTML = '<span class="material-symbols-outlined text-[16px]">check</span> All Reconciled';
+    this.classList.add('opacity-70', 'pointer-events-none');
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.03)]" data-active-classes="text-secondary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined">dashboard</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="portfolio" href="#"><span class="material-symbols-outlined">pie_chart</span><span class="font-label-sm text-label-sm mt-0.5">Portfolio</span></a><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="calendar" href="#"><span class="material-symbols-outlined">calendar_today</span><span class="font-label-sm text-label-sm mt-0.5">Calendar</span></a><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="alerts" href="#"><span class="material-symbols-outlined">notifications_active</span><span class="font-label-sm text-label-sm mt-0.5">Alerts</span></a><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="account" href="#"><span class="material-symbols-outlined">account_balance</span><span class="font-label-sm text-label-sm mt-0.5">Account</span></a></div></nav></body></html>

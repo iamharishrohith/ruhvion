@@ -1,5 +1,25 @@
 export type DivisionId = "holdings" | "systems" | "growth";
 
+export type ServiceIconKey =
+  | "building"
+  | "shield"
+  | "handshake"
+  | "landmark"
+  | "compass"
+  | "code"
+  | "wrench"
+  | "layout"
+  | "kanban"
+  | "barChart"
+  | "search"
+  | "megaphone"
+  | "palette"
+  | "film"
+  | "share2"
+  | "messageSquare"
+  | "layers"
+  | "cpu";
+
 export interface AcronymItem {
   code: string;
   word: string;
@@ -12,6 +32,14 @@ export interface ScopeRow {
   deliverable: string;
   engagement: string;
   cadence: string;
+  icon: ServiceIconKey;
+  image: string;
+}
+
+export interface FocusSector {
+  title: string;
+  detail: string;
+  icon: ServiceIconKey;
 }
 
 export interface FaqItem {
@@ -34,6 +62,7 @@ export interface DivisionDetail {
   imageAlt: string;
   deliverables: string[];
   engagementModel: string;
+  focusSectors?: FocusSector[];
   scopeMatrix: ScopeRow[];
   methodology: {
     step: string;
@@ -58,7 +87,7 @@ export const SITE_CONFIG = {
   name: "RUHVION",
   tagline:
     "Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks.",
-  url: "https://ruhviongroups.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://ruhviongroups.com",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "971566582382",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@ruhvion.com",
   responseSla: "Within 4 business hours",
@@ -84,8 +113,8 @@ export const ACRONYM_DOCTRINE: AcronymItem[] = [
   {
     code: "H",
     word: "Human-Centric",
-    meaning: "Interfaces and governance built around human clarity rather than algorithmic noise.",
-    division: "SaaS, AI & Automation",
+    meaning: "Interfaces, UI/UX, and governance built around human clarity rather than noise.",
+    division: "Tech & Systems",
   },
   {
     code: "V",
@@ -96,14 +125,14 @@ export const ACRONYM_DOCTRINE: AcronymItem[] = [
   {
     code: "I",
     word: "Intelligence",
-    meaning: "Applied AI systems, structured data pipelines, and Answer Engine authority.",
-    division: "Systems & Growth",
+    meaning: "Software engineering, data analysis, and Modern SEO / Search Every Optimization.",
+    division: "Tech & Systems",
   },
   {
     code: "ON",
     word: "Operational Networks",
-    meaning: "Connected distribution, multi-channel visibility, and resilient infrastructure.",
-    division: "Media, Marketing, SEO & AEO",
+    meaning: "Connected media promotion, creative production, and resilient distribution.",
+    division: "Media & Marketing",
   },
 ];
 
@@ -121,40 +150,70 @@ export const DIVISIONS: DivisionDetail[] = [
     directAnswer:
       "Ruhvion Holdings is the parent corporate division of RUHVION, responsible for venture formation, strategic capital allocation, executive governance, and cross-border joint ventures.",
     mandate:
-      "Long-horizon venture architecture backed by shared operational infrastructure.",
-    image: "/images/venture-portfolio.jpg",
+      "Long-horizon venture architecture backed by shared engineering and media infrastructure.",
+    image: "/images/holdings-architecture.jpg",
     imageAlt:
-      "Financial charts and market data displayed across screens beside printed performance graphics",
+      "Modern travertine and structural glass corporate atrium in crisp natural daylight",
     deliverables: [
-      "Venture formation & equity structuring",
-      "Cross-company governance & compliance oversight",
-      "Strategic joint ventures & asset acquisitions",
+      "Venture formation, cap table design & equity structuring",
+      "Cross-company governance, compliance & financial oversight",
+      "Strategic joint ventures, licensing & asset acquisitions",
     ],
     engagementModel: "Equity Partnership / Joint Venture / Advisory Mandate",
+    focusSectors: [
+      {
+        title: "Software & AI Infrastructure",
+        detail: "Vertical SaaS, workflow automation, and applied enterprise intelligence.",
+        icon: "cpu",
+      },
+      {
+        title: "Digital Media & Publishing",
+        detail: "High-trust editorial networks, creative studios, and brand distribution.",
+        icon: "layers",
+      },
+      {
+        title: "B2B Commercial Operations",
+        detail: "Logistics, dispatch, and multi-entity service infrastructure.",
+        icon: "building",
+      },
+      {
+        title: "Data & Search Systems",
+        detail: "Analytics platforms and Modern SEO authority assets.",
+        icon: "barChart",
+      },
+    ],
     scopeMatrix: [
       {
         capability: "Venture Architecture",
         deliverable: "Entity structuring, cap table design, and operating charters",
         engagement: "Co-founding / Majority",
         cadence: "4 to 8 weeks",
+        icon: "building",
+        image: "/images/holdings-architecture.jpg",
       },
       {
         capability: "Operational Governance",
         deliverable: "Shared finance, legal, and systems oversight across portfolio",
         engagement: "Portfolio Mandate",
         cadence: "Ongoing",
+        icon: "shield",
+        image: "/images/venture-portfolio.jpg",
       },
       {
         capability: "Strategic Partnerships",
         deliverable: "Commercial alliances, licensing, and market entry frameworks",
         engagement: "Joint Venture",
         cadence: "Quarterly",
+        icon: "handshake",
+        image: "/images/holdings-hero.jpg",
       },
       {
         capability: "Asset Stewardship",
         deliverable: "IP consolidation, brand protection, and capital deployment",
         engagement: "Holdings Level",
         cadence: "Annual / Continuous",
+        icon: "landmark",
+        image: "/images/venture-finance.jpg",
       },
     ],
     methodology: [
@@ -166,7 +225,7 @@ export const DIVISIONS: DivisionDetail[] = [
       {
         step: "02",
         title: "Infrastructure Alignment",
-        detail: "Connect the venture to RUHVION's shared software, automation, and distribution rails to compress time to market.",
+        detail: "Connect the venture to RUHVION's shared software engineering, data, and media rails to compress time to market.",
       },
       {
         step: "03",
@@ -178,7 +237,7 @@ export const DIVISIONS: DivisionDetail[] = [
       {
         question: "What does Ruhvion Holdings focus on?",
         answer:
-          "Ruhvion Holdings focuses on building, acquiring, and governing businesses with measurable real-world utility, supported by shared software automation and growth distribution.",
+          "Ruhvion Holdings focuses on building, acquiring, and governing businesses with measurable real-world utility, supported by shared software engineering and media distribution.",
       },
       {
         question: "Does Ruhvion Holdings partner with external founders?",
@@ -196,83 +255,115 @@ export const DIVISIONS: DivisionDetail[] = [
     id: "systems",
     index: "02",
     slug: "/systems",
-    name: "SaaS, AI & Automation",
-    shortTitle: "Systems",
-    subtitle: "Software Platforms, AI Agents & Workflows",
-    headline: "Software and intelligence built for real operations.",
+    name: "Tech, Engineering & Modern SEO",
+    shortTitle: "Tech & Systems",
+    subtitle: "Software, UI/UX, Agile Delivery, Data & Search Every Optimization",
+    headline: "Engineering, product design, and search built as one system.",
     summary:
-      "We architect custom SaaS products, autonomous AI workflows, and internal automation pipelines that eliminate manual operational friction.",
+      "Technical consultation, software engineering, problem-solving builds, UI/UX design, Agile/Scrum/Kanban delivery, data analysis, and Modern SEO (Search Every Optimization).",
     directAnswer:
-      "RUHVION's SaaS, AI & Automation division designs and ships multi-tenant software platforms, production AI agents, and API-driven workflow automation for commercial teams.",
+      "RUHVION's Tech & Systems division delivers end-to-end technical consultation, custom software engineering, applied problem-solving, UI/UX design, Agile/Scrum/Kanban management, data analysis, and Modern SEO (Search Every Optimization).",
     mandate:
-      "Production-grade software and deterministic AI pipelines with zero toy prototypes.",
-    image: "/images/saas-ai-card.svg",
+      "Production-grade software, measurable data clarity, and technical search visibility with zero toy prototypes.",
+    image: "/images/tech-engineering.jpg",
     imageAlt:
-      "A software platform interface with connected workflow steps and a central AI automation node",
+      "Clean daylight engineering studio workstation displaying UI/UX wireframes and structured data analysis",
     deliverables: [
-      "Custom multi-tenant SaaS platforms & client portals",
-      "Applied AI agents, RAG pipelines & document intelligence",
-      "End-to-end CRM, ERP & operational workflow automation",
+      "Tech consultation, software engineering & problem-with-solution builds",
+      "UI/UX designing, Agile / Scrum / Kanban management & data analysis",
+      "Modern SEO (Search Every Optimization) across search and AI engines",
     ],
-    engagementModel: "Dedicated Build Sprint / Retainer Engineering",
+    engagementModel: "Dedicated Build Sprint / Technical Consultation / Retainer",
     scopeMatrix: [
       {
-        capability: "Custom SaaS Engineering",
-        deliverable: "Full-stack web platforms, auth, billing, and role-based dashboards",
+        capability: "Tech Consultation",
+        deliverable: "Architecture audits, stack selection, build-vs-buy advisory & technical roadmaps",
+        engagement: "Advisory / Audit",
+        cadence: "1 to 3 weeks",
+        icon: "compass",
+        image: "/images/systems-hero.jpg",
+      },
+      {
+        capability: "Software Engineering",
+        deliverable: "Full-stack SaaS platforms, APIs, auth, billing & cloud/edge infrastructure",
         engagement: "Fixed Scope / Sprint",
         cadence: "6 to 12 weeks",
+        icon: "code",
+        image: "/images/tech-engineering.jpg",
       },
       {
-        capability: "AI Agents & Copilots",
-        deliverable: "Schema-enforced LLM workflows, knowledge retrieval, and eval harnesses",
-        engagement: "Build + Eval",
-        cadence: "3 to 6 weeks",
-      },
-      {
-        capability: "Operational Automation",
-        deliverable: "Webhook orchestration, WhatsApp/Mail routing, and database sync",
-        engagement: "Workflow Sprint",
+        capability: "Problem-with-Solution Tech",
+        deliverable: "Targeted engineering fixes for broken workflows, automation gaps & legacy bottlenecks",
+        engagement: "Solution Sprint",
         cadence: "2 to 4 weeks",
+        icon: "wrench",
+        image: "/images/software-automation.jpg",
       },
       {
-        capability: "Systems Integration",
-        deliverable: "Custom APIs, legacy data migration, and telemetry monitoring",
-        engagement: "Retainer",
+        capability: "UI/UX Designing",
+        deliverable: "Design systems, high-craft product interfaces, wireframes & conversion user flows",
+        engagement: "Design Sprint",
+        cadence: "2 to 5 weeks",
+        icon: "layout",
+        image: "/images/saas-ai-card.svg",
+      },
+      {
+        capability: "Agile, Scrum & Kanban Management",
+        deliverable: "Sprint planning, backlog architecture, velocity tracking & predictable release cadence",
+        engagement: "Delivery Retainer",
+        cadence: "Ongoing / Bi-weekly",
+        icon: "kanban",
+        image: "/images/software-infrastructure.jpg",
+      },
+      {
+        capability: "Data Analysis",
+        deliverable: "Operational dashboards, cohort & funnel metrics, KPI pipelines & reporting clarity",
+        engagement: "Analytics Build",
+        cadence: "2 to 4 weeks",
+        icon: "barChart",
+        image: "/images/digital-analytics.jpg",
+      },
+      {
+        capability: "Modern SEO (Search Every Optimization)",
+        deliverable: "Technical SEO, AEO, GEO, AIO, SXO & LLMO — schema graphs, Core Web Vitals & AI discoverability",
+        engagement: "Technical Retainer",
         cadence: "Monthly",
+        icon: "search",
+        image: "/images/systems-hero.jpg",
       },
     ],
     methodology: [
       {
         step: "01",
-        title: "Workflow Audit & Spec",
-        detail: "Map every manual handoff, data schema, and failure mode before writing a single line of application code.",
+        title: "Technical Audit & Problem Definition",
+        detail: "Map every workflow bottleneck, data schema, UX friction point, and search crawl gap before writing code.",
       },
       {
         step: "02",
-        title: "Architecture & Build",
-        detail: "Ship modular TypeScript systems, ACID-backed databases, and deterministic AI steps with clear observability.",
+        title: "Agile Build & Design Execution",
+        detail: "Ship modular TypeScript/cloud systems, clean UI/UX, and structured Modern SEO under disciplined Scrum or Kanban sprints.",
       },
       {
         step: "03",
-        title: "Verification & Handover",
-        detail: "Run load, security, and edge-case checks in production, then hand over clean documentation and source ownership.",
+        title: "Data Verification & Handover",
+        detail: "Validate telemetry, performance, and analytics accuracy in production, then hand over clean source ownership.",
       },
     ],
     faqs: [
       {
-        question: "Do clients retain full ownership of custom SaaS and automation code?",
+        question: "What is Modern SEO (Search Every Optimization)?",
         answer:
-          "Yes. For dedicated client builds, all custom repositories, schemas, and deployment configurations are handed over with full intellectual property ownership.",
+          "Modern SEO unifies traditional technical SEO with AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO, SXO, and LLMO under one engineering discipline — ensuring your site is fast, schema-structured, and discoverable across Google and AI answer engines.",
       },
       {
-        question: "How does RUHVION prevent AI hallucinations in business workflows?",
+        question: "Why are UI/UX, Agile Management, and Data Analysis in the Tech division?",
         answer:
-          "We enforce strict schema validation (JSON/Zod), grounded retrieval with source citations, and deterministic fallback paths rather than relying on unguarded free-text prompts.",
+          "Software fails when design, delivery governance, and data are disconnected from engineering. Keeping UI/UX, Scrum/Kanban delivery, and Data Analysis inside one technical team ensures every release solves the real operational problem.",
       },
       {
-        question: "Can you automate existing tools without replacing our whole stack?",
+        question: "Do clients retain full ownership of custom software and technical deliverables?",
         answer:
-          "Yes. Most automation engagements connect your existing CRM, accounting, WhatsApp, and email infrastructure through reliable APIs and background queues.",
+          "Yes. For dedicated client builds, all custom repositories, design files, schemas, and deployment configurations are handed over with full intellectual property ownership.",
       },
     ],
   },
@@ -280,88 +371,99 @@ export const DIVISIONS: DivisionDetail[] = [
     id: "growth",
     index: "03",
     slug: "/growth",
-    name: "Media, Marketing, SEO & AEO",
-    shortTitle: "Growth",
-    subtitle: "Social Media, Promotions, SEO, AEO, GEO, AIO, SXO & LLMO",
-    headline: "Visibility engineered for search and answer engines.",
+    name: "Media & Marketing",
+    shortTitle: "Media & Marketing",
+    subtitle: "Media Promotion, Designing, Editing, Social Media & Consultation",
+    headline: "Creative execution and promotion built for attention.",
     summary:
-      "RUHVION combines social media, paid campaigns, technical SEO, and search experience improvements to help businesses improve their digital visibility.",
+      "RUHVION's Media & Marketing division delivers media promotion, brand and campaign designing, video editing, social media management, and marketing consultation.",
     directAnswer:
-      "RUHVION's Growth division combines Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), Search Experience Optimization (SXO), and Large Language Model Optimization (LLMO) with social media and paid campaigns.",
+      "RUHVION's Media & Marketing division executes media promotion, visual designing, video & motion editing, end-to-end social media management, and strategic marketing consultation.",
     mandate:
-      "Compounding organic authority across Google, social feeds, ChatGPT, Gemini, and Perplexity.",
-    image: "/images/digital-analytics.jpg",
+      "High-craft visual storytelling, disciplined social distribution, and measurable promotional reach.",
+    image: "/images/media-production.jpg",
     imageAlt:
-      "Laptop screen showing social media performance metrics and analytics charts",
+      "Daylight creative studio with editing display, cinema lens, and physical brand design proofs",
     deliverables: [
-      "Technical SEO, site architecture & schema graphs",
-      "SEO, AEO, GEO, AIO & LLMO content and technical foundations",
-      "Social media systems & high-intent promotional campaigns",
+      "Media promotion & targeted paid campaign execution",
+      "Creative designing, video editing & motion post-production",
+      "Social media channel systems & marketing consultation",
     ],
-    engagementModel: "Monthly Growth Retainer / Launch Campaign",
+    engagementModel: "Monthly Creative Retainer / Campaign Launch / Consultation",
     scopeMatrix: [
       {
-        capability: "SEO & Search Architecture",
-        deliverable: "Core Web Vitals, internal linking, programmatic pages & crawl health",
-        engagement: "Retainer / Audit",
-        cadence: "Monthly",
-      },
-      {
-        capability: "AEO, GEO, AIO & LLMO",
-        deliverable: "Structured data, clear answer content, entity consistency & AI visibility monitoring",
-        engagement: "Specialized Sprint",
-        cadence: "4 to 8 weeks",
-      },
-      {
-        capability: "Social Media Engines",
-        deliverable: "Editorial calendars, short-form production & executive LinkedIn/X positioning",
-        engagement: "Monthly Retainer",
-        cadence: "Weekly Output",
-      },
-      {
-        capability: "Promotions & Paid Media",
-        deliverable: "Search, social ad creative, landing page SXO & conversion attribution",
-        engagement: "Performance",
+        capability: "Media Promotion",
+        deliverable: "Paid social & search promotion, launch amplification, audience targeting & ad spend optimization",
+        engagement: "Campaign / Performance",
         cadence: "Continuous",
+        icon: "megaphone",
+        image: "/images/growth-hero.jpg",
+      },
+      {
+        capability: "Designing",
+        deliverable: "Brand identity assets, campaign creatives, social templates, pitch decks & print/digital layouts",
+        engagement: "Creative Sprint",
+        cadence: "Weekly / Monthly",
+        icon: "palette",
+        image: "/images/media-production.jpg",
+      },
+      {
+        capability: "Editing",
+        deliverable: "Short-form reels, commercial video cuts, color grading, motion graphics & audio polish",
+        engagement: "Production Retainer",
+        cadence: "Weekly Output",
+        icon: "film",
+        image: "/images/media-production.jpg",
+      },
+      {
+        capability: "Social Media",
+        deliverable: "Editorial calendars, platform-native publishing, executive LinkedIn/X growth & community management",
+        engagement: "Monthly Retainer",
+        cadence: "Daily / Weekly",
+        icon: "share2",
+        image: "/images/digital-analytics.jpg",
+      },
+      {
+        capability: "Marketing Consultation",
+        deliverable: "Brand positioning, campaign strategy, messaging frameworks & channel mix advisory",
+        engagement: "Advisory / Workshop",
+        cadence: "Bi-weekly / Monthly",
+        icon: "messageSquare",
+        image: "/images/growth-hero.jpg",
       },
     ],
     methodology: [
       {
         step: "01",
-        title: "Search & Citation Baseline",
-        detail: "Audit how search crawlers and major AI answer engines currently interpret, rank, or omit your brand entity.",
+        title: "Brand & Channel Consultation",
+        detail: "Audit your current visual identity, audience positioning, and social channels to define a focused creative brief.",
       },
       {
         step: "02",
-        title: "Entity & Content Structuring",
-        detail: "Deploy clean schema graphs, answer-first editorial pages, and consistent social distribution tailored to buyer intent.",
+        title: "Designing & Editing Production",
+        detail: "Produce cohesive campaign visuals, edited video assets, and platform-native formats built to stop scrolling.",
       },
       {
         step: "03",
-        title: "SXO & Conversion Loop",
-        detail: "Optimize landing speed, clarity, and WhatsApp/Mail enquiry paths so increased traffic converts into qualified conversations.",
+        title: "Social Distribution & Media Promotion",
+        detail: "Publish consistently across core channels and amplify winning creatives through targeted media promotion.",
       },
     ],
     faqs: [
       {
-        question: "What is the difference between SEO, AEO, and GEO?",
+        question: "What services are included under Media & Marketing?",
         answer:
-          "SEO improves a site's eligibility and relevance in traditional search. AEO (Answer Engine Optimization) makes useful answers easier to understand, while GEO (Generative Engine Optimization) focuses on clear, consistent information that generative systems can interpret. Outcomes depend on each platform's systems.",
+          "Media & Marketing covers five focused services: Media Promotion, Designing, Editing (video & motion), Social Media management, and Marketing Consultation. Technical SEO and Search Every Optimization sit within our Tech & Systems division.",
       },
       {
-        question: "Why does LLMO matter for modern businesses?",
+        question: "Can we engage RUHVION just for Editing, Designing, or Consultation?",
         answer:
-          "LLMO (Large Language Model Optimization) is the practice of making a brand's public information clear, consistent, and machine-readable. It can support understanding by language models, but cannot guarantee inclusion or recommendations.",
+          "Yes. You can book a focused creative sprint for Designing or Editing, a Marketing Consultation advisory engagement, or a full monthly Social Media + Promotion retainer.",
       },
       {
-        question: "What do AIO and SXO mean?",
+        question: "How does Media & Marketing work alongside the Tech division?",
         answer:
-          "AIO (AI Optimization) improves how clearly a business and its information are represented across AI-driven discovery surfaces. SXO (Search Experience Optimization) combines search visibility with a useful, accessible page experience that helps visitors find and act on information.",
-      },
-      {
-        question: "Do you handle both organic social media and paid promotions?",
-        answer:
-          "Yes. We align organic editorial presence with targeted promotional campaigns and conversion-focused landing pages under one unified reporting cadence.",
+          "Our creative and promotion output connects cleanly to landing pages, analytics tracking, and Modern SEO built by the Tech & Systems team so attention converts into qualified enquiries.",
       },
     ],
   },
@@ -383,38 +485,38 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     id: "cs-systems-01",
     division: "systems",
-    divisionLabel: "02 Systems",
+    divisionLabel: "02 Tech & Systems",
     sector: "B2B Logistics & Dispatch",
-    title: "Automated Document Triage & Client Portal SaaS",
+    title: "Automated Document Triage, UI/UX & Client Portal SaaS",
     challenge:
       "Operations staff spent over 30 hours weekly re-keying PDF manifests into dispatch tables and answering status requests.",
     execution:
-      "Engineered a multi-tenant web portal with schema-validated AI extraction and automated WhatsApp status notifications.",
+      "Engineered a multi-tenant web portal with clean UI/UX, schema-validated AI extraction, and automated WhatsApp status notifications under Agile sprints.",
     outcome: "Reduced manual manifest entry by 84% while preserving full human review on flagged exceptions.",
   },
   {
     id: "cs-systems-02",
     division: "systems",
-    divisionLabel: "02 Systems",
-    sector: "Professional Services",
-    title: "Dual-Channel Lead Routing & CRM Qualification Pipeline",
+    divisionLabel: "02 Tech & Systems",
+    sector: "Enterprise Software",
+    title: "Modern SEO (Search Every Optimization) & Data Architecture Overhaul",
     challenge:
-      "Inbound email and messaging enquiries were lost between personal phones and unmonitored inboxes.",
+      "A high-ticket B2B platform ranked poorly for non-branded intent and lacked visibility in AI answer engines.",
     execution:
-      "Built an automated intake router that classifies intent, logs structured briefs, and triggers instant WhatsApp and Mail acknowledgements.",
-    outcome: "First-response latency dropped from 18 hours to under 15 minutes.",
+      "Rebuilt technical information architecture, Core Web Vitals, Organization/Service JSON-LD graphs, and llms.txt indexing.",
+    outcome: "Achieved recurring brand citations across major AI answer engines and a 2.4x lift in qualified organic enquiries.",
   },
   {
     id: "cs-growth-01",
     division: "growth",
-    divisionLabel: "03 Growth",
-    sector: "Enterprise Software",
-    title: "Technical SEO, AEO & llms.txt Architecture Overhaul",
+    divisionLabel: "03 Media & Marketing",
+    sector: "Commercial Services",
+    title: "Integrated Media Promotion, Video Editing & Social Engine",
     challenge:
-      "A high-ticket B2B platform ranked poorly for non-branded intent and was invisible in AI assistant vendor comparisons.",
+      "Inconsistent visual identity and sporadic posting led to low brand recall and high paid acquisition costs.",
     execution:
-      "Rebuilt information architecture around direct-answer documentation, Organization/Service JSON-LD graphs, and llms.txt indexing.",
-    outcome: "Achieved recurring brand citations across major AI answer engines and a 2.4x lift in qualified organic enquiries.",
+      "Established a unified design system, weekly short-form video editing pipeline, and targeted media promotion backed by marketing consultation.",
+    outcome: "Consistent weekly multi-channel reach with measurably higher qualified inbound enquiries.",
   },
 ];
 

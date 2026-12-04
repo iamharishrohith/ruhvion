@@ -7,7 +7,7 @@ import { SITE_CONFIG } from "@/lib/ruhvion-data";
 export const metadata: Metadata = {
   title: "Services — Select a Division",
   description:
-    "Explore RUHVION's three core divisions: Ruhvion Holdings, SaaS, AI & Automation, and Media, Marketing, SEO & AEO.",
+    "Explore RUHVION's three core divisions: Ruhvion Holdings, Tech, Engineering & Modern SEO, and Media & Marketing.",
   alternates: { canonical: `${SITE_CONFIG.url}/services` },
 };
 

@@ -9,6 +9,7 @@ import { getWhatsAppUrl, type DivisionDetail } from "@/lib/ruhvion-data";
 import { buildDivisionJsonLd } from "@/lib/seo";
 import { FaqAccordion } from "./FaqAccordion";
 import { DualEnquirySection } from "./DualEnquirySection";
+import { ServiceIcon } from "./ServiceIcon";
 
 export function DivisionDetailView({ division }: { division: DivisionDetail }) {
   const jsonLd = buildDivisionJsonLd(division);
@@ -93,11 +94,50 @@ export function DivisionDetailView({ division }: { division: DivisionDetail }) {
         </div>
       </section>
 
+      {division.focusSectors && division.focusSectors.length > 0 && (
+        <section className="border-t hairline-border bg-paper py-16 sm:py-24">
+          <div className="mx-auto max-w-7xl space-y-8 px-5 sm:px-8">
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p className="text-xs font-medium uppercase tracking-[0.14em] text-brass">
+                  Stewardship Mandate
+                </p>
+                <h2 className="mt-2 text-3xl font-semibold tracking-[-0.04em] text-ink sm:text-4xl">
+                  Priority sectors &amp; capital focus
+                </h2>
+              </div>
+              <span className="max-w-sm text-sm leading-relaxed text-ink-muted">
+                Long-horizon operating ventures backed by shared engineering and media rails.
+              </span>
+            </div>
+
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {division.focusSectors.map((sector) => (
+                <article
+                  key={sector.title}
+                  className="rounded-2xl border hairline-border bg-white p-6 transition-shadow hover:shadow-[0_14px_40px_rgba(17,21,27,0.06)]"
+                >
+                  <span className="inline-flex rounded-full border hairline-border bg-parchment p-2.5 text-brass">
+                    <ServiceIcon name={sector.icon} className="h-4 w-4" />
+                  </span>
+                  <h3 className="mt-4 text-lg font-semibold tracking-[-0.02em] text-ink">
+                    {sector.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
+                    {sector.detail}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       <section
         id="scope-matrix"
         className="bg-gallery py-20 sm:py-28"
       >
-        <div className="mx-auto max-w-7xl space-y-9 px-5 sm:px-8">
+        <div className="mx-auto max-w-7xl space-y-10 px-5 sm:px-8">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <h2 className="text-3xl font-semibold tracking-[-0.04em] text-ink sm:text-4xl">
@@ -109,35 +149,38 @@ export function DivisionDetailView({ division }: { division: DivisionDetail }) {
             </span>
           </div>
 
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="border-b hairline-border text-sm font-medium text-ink-muted">
-                  <th className="py-4 pr-5 font-medium">Capability</th>
-                  <th className="py-4 px-5 font-medium">What’s included</th>
-                  <th className="py-4 px-5 font-medium">Engagement</th>
-                  <th className="py-4 pl-5 font-medium">Typical timing</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y hairline-border text-base">
-                {division.scopeMatrix.map((row) => (
-                  <tr key={row.capability}>
-                    <td className="py-5 pr-5 font-medium text-ink whitespace-nowrap">
-                      {row.capability}
-                    </td>
-                    <td className="py-5 px-5 text-ink-secondary">
-                      {row.deliverable}
-                    </td>
-                    <td className="py-5 px-5 text-ink-muted whitespace-nowrap">
-                      {row.engagement}
-                    </td>
-                    <td className="py-5 pl-5 text-ink-muted whitespace-nowrap tabular-nums">
-                      {row.cadence}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {division.scopeMatrix.map((row) => (
+              <article
+                key={row.capability}
+                className="group flex flex-col overflow-hidden rounded-2xl border hairline-border bg-white transition-shadow hover:shadow-[0_18px_50px_rgba(17,21,27,0.07)]"
+              >
+                <div className="relative aspect-[16/10] overflow-hidden bg-parchment">
+                  <Image
+                    src={row.image}
+                    alt={`${row.capability} — ${division.name}`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-[1.035]"
+                  />
+                  <span className="absolute left-3.5 top-3.5 rounded-full border border-white/60 bg-white/90 p-2 text-ink shadow-sm backdrop-blur-sm">
+                    <ServiceIcon name={row.icon} className="h-4 w-4 text-brass" />
+                  </span>
+                </div>
+                <div className="flex flex-1 flex-col p-5 sm:p-6">
+                  <h3 className="text-lg font-semibold tracking-[-0.02em] text-ink">
+                    {row.capability}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
+                    {row.deliverable}
+                  </p>
+                  <div className="mt-auto flex items-center justify-between gap-3 border-t hairline-border pt-4 text-xs text-ink-muted">
+                    <span>{row.engagement}</span>
+                    <span className="font-medium text-ink tabular-nums">{row.cadence}</span>
+                  </div>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </section>

@@ -1,13 +1,13 @@
 # RUHVION
 
-> Venture stewardship, practical software, and digital growth for teams building what comes next.
+> Venture stewardship, tech engineering & Modern SEO, and media & marketing for teams building what comes next.
 
-RUHVION is an operating group with three divisions: Ruhvion Holdings, SaaS, AI & Automation, and Media, Marketing, SEO & AEO.
+RUHVION is an operating group with three divisions: Ruhvion Holdings, Tech, Engineering & Modern SEO, and Media & Marketing.
 
 ## Divisions
-- [Ruhvion Holdings](https://ruhviongroups.com/holdings): Venture formation, capital allocation, governance, and strategic partnerships.
-- [SaaS, AI & Automation](https://ruhviongroups.com/systems): Custom SaaS platforms, applied AI systems, and operational workflow automation.
-- [Media, Marketing, SEO & AEO](https://ruhviongroups.com/growth): Social media, paid campaigns, technical SEO, AEO, GEO, AIO, SXO, and LLMO.
+- [Ruhvion Holdings](https://ruhviongroups.com/holdings): Venture formation, capital allocation, governance, priority sector stewardship, and strategic partnerships.
+- [Tech, Engineering & Modern SEO](https://ruhviongroups.com/systems): Tech consultation, software engineering, problem-with-solution engineering, UI/UX designing, Agile/Scrum/Kanban management, data analysis, and Modern SEO (Search Every Optimization — unifying SEO, AEO, GEO, AIO, SXO, and LLMO).
+- [Media & Marketing](https://ruhviongroups.com/growth): Media promotion, designing, video & motion editing, social media management, and marketing consultation.
 
 ## Company
 - [Services](https://ruhviongroups.com/services)

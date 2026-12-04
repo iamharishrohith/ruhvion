@@ -3,32 +3,32 @@
 Website: https://ruhviongroups.com
 Contact: hello@ruhvion.com
 
-RUHVION is an operating group organized into three divisions. It provides venture stewardship, software engineering, AI automation, and digital growth services. Descriptions below explain the services offered; rankings, citations, recommendations, or business outcomes are not guaranteed.
+RUHVION is an operating group organized into three divisions: Ruhvion Holdings, Tech, Engineering & Modern SEO, and Media & Marketing. Descriptions below explain the services offered; rankings, citations, recommendations, or business outcomes are not guaranteed.
 
 ## 1. Ruhvion Holdings
 Page: https://ruhviongroups.com/holdings
 
-Venture formation, strategic capital allocation, executive governance, portfolio operations, and strategic partnerships.
+Venture formation, strategic capital allocation, executive governance, portfolio operations, priority sector stewardship, and strategic partnerships.
 
-## 2. SaaS, AI & Automation
+## 2. Tech, Engineering & Modern SEO
 Page: https://ruhviongroups.com/systems
 
-Custom multi-tenant SaaS platforms, applied AI agents, retrieval-augmented generation (RAG) systems, API integrations, and workflow automation for commercial teams.
+- Tech Consultation: Architecture audits, stack selection, build-vs-buy advisory, and technical roadmaps.
+- Software Engineering: Custom multi-tenant SaaS platforms, APIs, cloud/edge infrastructure, and workflow automation.
+- Problem-with-Solution Tech: Targeted engineering fixes for broken workflows and operational bottlenecks.
+- UI/UX Designing: Product interfaces, design systems, wireframes, and conversion user flows.
+- Agile, Scrum & Kanban Management: Sprint planning, backlog governance, and predictable release cadence.
+- Data Analysis: Operational dashboards, cohort/funnel analytics, and KPI pipelines.
+- Modern SEO (Search Every Optimization): Unifies technical SEO, AEO, GEO, AIO, SXO, and LLMO into one engineering discipline for crawlability, schema graphs, Core Web Vitals, and AI discoverability.
 
-## 3. Media, Marketing, SEO & AEO
+## 3. Media & Marketing
 Page: https://ruhviongroups.com/growth
 
-Social media management, paid campaigns, technical SEO, and discovery-focused content and site improvements.
-
-### Search and AI discovery terms
-- SEO: Search Engine Optimization, improving relevance, crawlability, and presentation in traditional search.
-- AEO: Answer Engine Optimization, structuring useful information so answer systems can interpret it.
-- GEO: Generative Engine Optimization, improving the clarity and consistency of information presented to generative systems.
-- AIO: AI Optimization, a broad practice of improving how a business and its information are represented across AI-driven discovery surfaces.
-- SXO: Search Experience Optimization, combining search visibility with a useful, accessible website experience.
-- LLMO: Large Language Model Optimization, making public business information clear, consistent, and machine-readable for language model systems.
-
-These are service areas, not platform ranking factors or guarantees. Search and AI products control their own crawling, indexing, selection, and response behavior.
+- Media Promotion: Paid social & search promotion, launch amplification, and audience targeting.
+- Designing: Brand identity assets, campaign creatives, pitch decks, and layout systems.
+- Editing: Short-form reels, commercial video cuts, color grading, and motion graphics.
+- Social Media: Editorial calendars, platform-native publishing, and channel management.
+- Marketing Consultation: Brand positioning, campaign strategy, and channel mix advisory.
 
 ## Company pages
 - Services: https://ruhviongroups.com/services

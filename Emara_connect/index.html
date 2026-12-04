@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMARA Connect — Design System & Screen Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: "#f7f9fb",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#eceef0",
+            "on-surface": "#191c1e",
+            "on-surface-variant": "#44474d",
+            "primary-container": "#0b1f3a",
+            secondary: "#006a61",
+            "secondary-container": "#86f2e4",
+            "on-secondary-container": "#006f66",
+            outline: "#75777e",
+          },
+          fontFamily: {
+            display: ["Plus Jakarta Sans", "sans-serif"],
+            sans: ["Inter", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-sans antialiased min-h-screen">
+  <header class="sticky top-0 z-30 bg-surface/85 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="font-display font-semibold text-lg tracking-tight text-primary-container uppercase">EMARA</span>
+          <span class="font-display font-medium text-lg tracking-widest text-secondary uppercase">Connect</span>
+          <span class="ml-2 px-2.5 py-0.5 rounded-full text-xs font-medium bg-secondary-container/40 text-on-secondary-container">Obsidian Sovereign</span>
+        </div>
+        <p class="text-xs text-on-surface-variant mt-0.5">Private Shareholder Portal · 13 Extracted Screens · Design System & Prototype Index</p>
+      </div>
+      <div class="flex items-center gap-3 text-xs">
+        <a href="design-system/DESIGN.md" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-50 font-medium">DESIGN.md</a>
+        <a href="design-system/tailwind.config.js" class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-50 font-medium">tailwind.config.js</a>
+        <a href="README.md" class="px-3 py-1.5 rounded-lg bg-primary-container text-white hover:opacity-95 font-medium">Architecture &amp; Gaps</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-8">
+    <section class="mb-8 p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs flex flex-wrap items-center justify-between gap-2">
+      <div>
+        <strong class="font-semibold">Export Audit Notice:</strong>
+        Source archive contained duplicate <code class="font-mono bg-amber-100 px-1 rounded">page_05</code> (split into <code class="font-mono bg-amber-100 px-1 rounded">05a</code> &amp; <code class="font-mono bg-amber-100 px-1 rounded">05b</code>) and omitted <code class="font-mono bg-amber-100 px-1 rounded">page_11</code>, <code class="font-mono bg-amber-100 px-1 rounded">page_13</code>, and <code class="font-mono bg-amber-100 px-1 rounded">page_14</code>.
+      </div>
+      <span class="font-medium">13 / 16 slots present</span>
+    </section>
+
+    <div id="gallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+  </main>
+
+  <script>
+    const screens = [
+      { id: "01", domain: "Access & Identity", title: "Biometric Login & Auth", path: "01-auth-biometric-login", shell: "mobile_blank" },
+      { id: "02", domain: "Core Overview", title: "Shareholder Home Dashboard", path: "02-home-dashboard", shell: "mobile_tab" },
+      { id: "03", domain: "Shareholder Account", title: "My Contribution & Account", path: "03-my-contribution-account", shell: "mobile_tab" },
+      { id: "04", domain: "Capital & Assets", title: "Company Investment Portfolio", path: "04-investment-portfolio", shell: "mobile_tab" },
+      { id: "05a", domain: "Capital & Assets", title: "Investment Detail (UZDPART)", path: "05a-investment-detail-uzdpart", shell: "mobile_tab" },
+      { id: "05b", domain: "Capital & Assets", title: "Profit & Returns Analytics", path: "05b-profit-returns-analytics", shell: "mobile_tab" },
+      { id: "06", domain: "Treasury", title: "Cash & Bank Fund Position", path: "06-cash-bank-position", shell: "mobile_tab" },
+      { id: "07", domain: "Governance", title: "Calendar & Governance Meetings", path: "07-calendar-governance-meetings", shell: "mobile_tab" },
+      { id: "08", domain: "Communications", title: "Notifications & Announcements", path: "08-notifications-announcements", shell: "mobile_tab" },
+      { id: "09", domain: "Operations & Vault", title: "Secure Document Vault", path: "09-secure-document-vault", shell: "mobile_tab" },
+      { id: "10", domain: "Governance", title: "Digital Voting & Resolutions", path: "10-digital-voting-resolutions", shell: "mobile_tab" },
+      { id: "12", domain: "Operations & Vault", title: "Queries, Complaints & Help Desk", path: "12-queries-complaints-helpdesk", shell: "mobile_tab" },
+      { id: "15", domain: "Governance", title: "Company Profile & Governance", path: "15-company-profile-governance", shell: "mobile_tab" },
+    ];
+
+    const gallery = document.getElementById("gallery");
+    gallery.innerHTML = screens.map((s) => `
+      <article class="bg-surface-container-lowest rounded-xl border border-slate-200 overflow-hidden flex flex-col hover:border-slate-300 transition-colors">
+        <div class="p-3 border-b border-slate-100 flex items-center justify-between gap-2">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-secondary">${s.domain}</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant">#${s.id}</span>
+        </div>
+        <a href="screens/${s.path}/index.html" class="block bg-slate-100 aspect-[9/16] overflow-hidden group">
+          <img src="screens/${s.path}/screen.png" alt="${s.title}" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-300" loading="lazy" />
+        </a>
+        <div class="p-4 flex flex-col gap-2 mt-auto border-t border-slate-100">
+          <h2 class="font-display font-semibold text-sm text-on-surface">${s.title}</h2>
+          <div class="flex items-center justify-between text-xs text-on-surface-variant">
+            <span class="font-mono">${s.shell}</span>
+            <div class="flex items-center gap-2">
+              <a href="screens/${s.path}/screen.png" class="hover:text-on-surface underline">PNG</a>
+              <a href="screens/${s.path}/index.html" class="px-2.5 py-1 rounded-md bg-primary-container text-white font-medium hover:opacity-95">Open HTML</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    `).join("");
+  </script>
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-on-surface": "#eff1f3", "on-secondary-fixed": "#00201d", "on-primary-container": "#7587a7", "primary-container": "#0b1f3a", "surface-bright": "#f7f9fb", "on-tertiary": "#ffffff", "error": "#ba1a1a", "surface-container-highest": "#e0e3e5", "error-container": "#ffdad6", "on-error-container": "#93000a", "on-secondary-container": "#006f66", "secondary": "#006a61", "surface-container-low": "#f2f4f6", "on-secondary-fixed-variant": "#005049", "on-background": "#191c1e", "on-surface-variant": "#44474d", "secondary-fixed": "#89f5e7", "surface-tint": "#4d5f7d", "on-tertiary-fixed": "#121e1c", "inverse-surface": "#2d3133", "tertiary-fixed-dim": "#bcc9c6", "surface": "#f7f9fb", "surface-container": "#eceef0", "surface-container-high": "#e6e8ea", "tertiary-fixed": "#d8e5e2", "tertiary-container": "#162120", "secondary-container": "#86f2e4", "background": "#f7f9fb", "on-primary-fixed": "#071c36", "on-tertiary-container": "#7d8987", "surface-dim": "#d8dadc", "on-tertiary-fixed-variant": "#3d4947", "surface-container-lowest": "#ffffff", "on-primary-fixed-variant": "#364764", "surface-variant": "#e0e3e5", "inverse-primary": "#b5c7ea", "outline": "#75777e", "primary": "#000615", "on-primary": "#ffffff", "primary-fixed-dim": "#b5c7ea", "on-secondary": "#ffffff", "primary-fixed": "#d6e3ff", "on-surface": "#191c1e", "outline-variant": "#c4c6ce", "on-error": "#ffffff", "secondary-fixed-dim": "#6bd8cb", "tertiary": "#010807" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-lg": "1.25rem", "space-md": "1rem", "gutter-mobile": "1rem", "space-xl": "1.5rem", "margin-mobile": "1rem", "gutter": "1.5rem", "margin": "2rem", "space-xs": "0.25rem", "space-sm": "0.5rem" }, fontFamily: { "display-lg-mobile": ["Plus Jakarta Sans"], "label-md": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-md": ["Inter"], "tabular-figure": ["Inter"], "label-lg": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "title-md": ["Inter"] }, fontSize: { "display-lg-mobile": ["1.75rem", { lineHeight: "2.25rem", letterSpacing: "-0.02em", fontWeight: "600" }], "label-md": ["0.75rem", { lineHeight: "1rem", letterSpacing: "0.02em", fontWeight: "500" }], "headline-md": ["1.25rem", { lineHeight: "1.75rem", letterSpacing: "-0.015em", fontWeight: "600" }], "body-sm": ["0.8125rem", { lineHeight: "1.25rem", fontWeight: "400" }], "display-lg": ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.025em", fontWeight: "600" }], "label-sm": ["0.6875rem", { lineHeight: "0.875rem", letterSpacing: "0.04em", fontWeight: "600" }], "body-md": ["0.875rem", { lineHeight: "1.375rem", fontWeight: "400" }], "tabular-figure": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0em", fontWeight: "500" }], "label-lg": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "500" }], "headline-sm": ["1.125rem", { lineHeight: "1.5rem", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["1.5rem", { lineHeight: "2rem", letterSpacing: "-0.02em", fontWeight: "600" }], "body-lg": ["1rem", { lineHeight: "1.5rem", fontWeight: "400" }], "title-md": ["1rem", { lineHeight: "1.5rem", letterSpacing: "-0.01em", fontWeight: "500" }] } } } };</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; min-height: 100%; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; } .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 350, 'GRAD' 0, 'opsz' 24; font-size: 22px; } body { min-height: max(884px, 100dvh); }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="EMARA Connect Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA5APYzAvUM0U9S-GnTLFDvfDXHqvMq1QdJhNEEKnqXbIFXZfzStRUqB8HbrA6T6sk714JYqX0TdSJZZ23iIIToSg5ZYTJ7IQyrdl4cdjuWv4Ds6B32vRTHaEy9xiIp2qPUgq3t82tBZBzBUr5rFIr7BtzmvLksOYWsQPlDfkv22P43UQMCptnlZs-_4IWzuv2694_b-E6n_5EEgBboRW3kfXso7jHZra1805w7JALo0A"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-tight tracking-tight">EMARA</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Connect</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin-mobile pb-space-xl">
+<!-- Header & Pill Section -->
+<div class="flex flex-col pt-space-md mb-space-md">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed/30 text-on-secondary-container">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase">Sovereign Custody · 256-Bit Encrypted</span>
+</div>
+<button aria-label="Vault Filter and Search" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[19px]">tune</span>
+</button>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Secure Document Vault</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+      Institutional charter repository, statutory filings &amp; verified shareholder records.
+    </p>
+</div>
+<!-- Vault Search & Storage Overview Banner -->
+<div class="bg-primary-container text-surface-container-lowest rounded-xl p-space-md shadow-sm mb-space-lg relative overflow-hidden">
+<div class="relative z-10 flex flex-col gap-space-md">
+<!-- Search Bar -->
+<div class="relative flex items-center w-full">
+<span class="material-symbols-outlined absolute left-3 text-on-primary-container text-[19px]">search</span>
+<input class="w-full bg-surface-container-lowest/10 placeholder:text-on-primary-container/80 text-surface-bright pl-9 pr-8 py-2 rounded-lg font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest/15 transition-all" placeholder="Search 142 documents, resolutions, audit packs..." type="text"/>
+<span class="material-symbols-outlined absolute right-2.5 text-on-primary-container text-[16px]">lock</span>
+</div>
+<!-- Quick Metrics Strip -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<div class="bg-surface-container-lowest/5 rounded-lg p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-primary-container">Total Repository</span>
+<span class="font-headline-sm text-headline-sm text-surface-bright font-tabular-figure mt-0.5">142 Documents</span>
+</div>
+<div class="bg-surface-container-lowest/5 rounded-lg p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-primary-container">Encryption Standard</span>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+<span class="font-tabular-figure text-body-sm text-surface-bright">AES-256 HSM</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest/5 rounded-lg p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-primary-container">Statutory Rulebook</span>
+<span class="font-tabular-figure text-body-sm text-surface-bright mt-0.5 truncate">DIFC Certified</span>
+</div>
+<div class="bg-surface-container-lowest/5 rounded-lg p-2 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-primary-container">Active Clearance</span>
+<span class="font-tabular-figure text-body-sm text-secondary-fixed mt-0.5">Tier 1 · Sovereign</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pinned Master Charters (Horizontal Quick Access) -->
+<div class="flex flex-col mb-space-lg">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">Pinned Master Charters</span>
+<span class="font-label-sm text-label-sm text-secondary font-tabular-figure">2 Essential Files</span>
+</div>
+<div class="flex gap-space-sm overflow-x-auto pb-1.5 -mx-margin-mobile px-margin-mobile no-scrollbar">
+<!-- Charter Card 1 -->
+<div class="min-w-[260px] max-w-[280px] bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between shrink-0">
+<div>
+<div class="flex items-start justify-between mb-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-tabular-figure">v4.2</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-primary line-clamp-1">Trade License &amp; Commercial Reg.</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">DIFC Registrar · Statutory Copy</p>
+</div>
+<div class="pt-3 mt-3 flex items-center justify-between bg-surface-container-low/40 rounded-lg px-2.5 py-1.5">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">Valid to 20 Dec 2027</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">PDF · 2.4 MB</span>
+</div>
+<button aria-label="Download License" class="w-7 h-7 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary hover:text-secondary shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[17px]">download</span>
+</button>
+</div>
+</div>
+<!-- Charter Card 2 -->
+<div class="min-w-[260px] max-w-[280px] bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between shrink-0">
+<div>
+<div class="flex items-start justify-between mb-2">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">gavel</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed/20 text-on-secondary-container font-label-sm text-label-sm">Ratified</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-primary line-clamp-1">Memorandum &amp; Articles of Assoc.</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">MOA &amp; AOA · Official Seal</p>
+</div>
+<div class="pt-3 mt-3 flex items-center justify-between bg-surface-container-low/40 rounded-lg px-2.5 py-1.5">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Statutory Seal</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">PDF · 6.8 MB</span>
+</div>
+<button aria-label="Download MOA" class="w-7 h-7 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary hover:text-secondary shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[17px]">download</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Document Spotlight: Governance Metadata -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm mb-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider">Spotlight Statutory Asset</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-tabular-figure">v3.2 Audit Committee</span>
+</div>
+<div class="flex items-start gap-space-sm mb-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-surface-bright flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">description</span>
+</div>
+<div class="min-w-0 flex-1">
+<h2 class="font-headline-sm text-headline-sm text-primary truncate leading-tight">EMARA-AUDITED-FINANCIALS-2026-Q3.pdf</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Audit Reports / KPMG Lower Gulf</p>
+</div>
+</div>
+<!-- Metadata Badges Cadence -->
+<div class="grid grid-cols-2 gap-space-xs mb-space-md pt-space-xs">
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Access Scope</span>
+<span class="font-title-md text-title-md text-primary font-medium text-xs mt-0.5 block truncate">Class A &amp; Board Admins</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Approval Status</span>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-secondary text-[14px]">check_circle</span>
+<span class="font-title-md text-title-md text-secondary font-medium text-xs truncate">Board Ratified</span>
+</div>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Upload Date</span>
+<span class="font-title-md text-title-md text-primary font-tabular-figure text-xs mt-0.5 block">18 Oct 2026</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Retention Term</span>
+<span class="font-title-md text-title-md text-primary font-tabular-figure text-xs mt-0.5 block">Permanent Record</span>
+</div>
+</div>
+<!-- Actions & Watermark Tag -->
+<div class="flex flex-col gap-space-xs">
+<button class="w-full h-10 rounded-lg bg-primary-container text-surface-container-lowest font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">lock_clock</span>
+<span>Download Watermarked PDF (EMR-004)</span>
+</button>
+<div class="flex items-center justify-between px-1 pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">verified</span>
+          Sha-256 Sign: <span class="font-tabular-figure">#a49f..c29</span>
+</span>
+<button class="font-label-sm text-label-sm text-secondary hover:underline flex items-center gap-0.5" type="button">
+<span>Version History (3)</span>
+<span class="material-symbols-outlined text-[13px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Isolated Personal Shareholder Vault (EMR-004) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm mb-space-lg relative">
+<div class="flex items-start justify-between mb-space-xs">
+<div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">fingerprint</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider">Restricted Sovereign Partition</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary mt-1">Tariq Al-Mansoor (EMR-004)</h2>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed/20 text-on-secondary-container font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">lock</span>
+<span>Encrypted</span>
+</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+      Personal statutory files are cryptographically segregated. Accessible only by Member EMR-004 and authorized Custodian.
+    </p>
+<!-- Document List in Isolated Card -->
+<div class="flex flex-col gap-space-xs">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[17px]">workspace_premium</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-primary font-medium truncate">EMR-004-Share-Certificate-Class-A.pdf</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">v1.0 · Issued 15 Jan 2024 · Verified</p>
+</div>
+</div>
+<button aria-label="Download Share Certificate" class="w-7 h-7 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 ml-2 hover:text-secondary shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[17px]">badge</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-primary font-medium truncate">Passport-&amp;-KYC-Verification-Pack.pdf</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">Valid until 14 Aug 2029 · Approved</p>
+</div>
+</div>
+<button aria-label="Download KYC Pack" class="w-7 h-7 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 ml-2 hover:text-secondary shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[17px]">assignment_turned_in</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-primary font-medium truncate">Signed-Escrow-Mandate-2026.pdf</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">Executed 02 Jan 2026 · Signed</p>
+</div>
+</div>
+<button aria-label="Download Escrow Mandate" class="w-7 h-7 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 ml-2 hover:text-secondary shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[17px]">receipt_long</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-primary font-medium truncate">Nov-2026-Contribution-Wire-Slip-FT26291.pdf</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">AED 3,750,000 · Maker-Checker Passed</p>
+</div>
+</div>
+<button aria-label="Download Wire Slip" class="w-7 h-7 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 ml-2 hover:text-secondary shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Document Folder Architecture Section -->
+<div class="flex flex-col mb-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">Statutory Architecture</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Master Folder Index</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">11 Classified Volumes</span>
+</div>
+<!-- Folder Stack with Clean Swiss Treatment -->
+<div class="flex flex-col gap-space-xs">
+<!-- Folder Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">folder</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Trade License &amp; Registration</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">4 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-secondary">Public Sovereign</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">balance</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Memorandum &amp; Articles of Assoc.</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">3 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Constitutional</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed/20 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">handshake</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Shareholder Agreements</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">8 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-secondary">Strict Shareholder Access</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">domain_add</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Investment Agreements</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">18 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">CapEx &amp; Portfolio</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 5 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Financial Statements</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">12 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-secondary">Certified Annual</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 6 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Monthly Accounts Reports</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">24 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Treasury &amp; Mgmt</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 7 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed/20 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">fact_check</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Audit Reports</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">6 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-secondary font-tabular-figure">KPMG Lower Gulf Signed</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 8 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Meeting Minutes</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">16 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">AGM &amp; EGM Records</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 9 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">how_to_reg</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Board Resolutions</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">14 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-secondary">Ratified &amp; Sealed</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 10 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-surface-container-lowest flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">lock_person</span>
+</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<p class="font-title-md text-title-md text-primary truncate">Individual Shareholder Documents</p>
+</div>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">7 Files</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-error">Strict Isolation EMR-004</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+<!-- Folder Item 11 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between hover:bg-surface-container-low/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-primary truncate">Contribution Receipts</p>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-tabular-figure">18 Vouchers</span>
+<span class="text-outline text-xs">·</span>
+<span class="font-label-sm text-label-sm text-secondary">Escrow Cleared</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Document Governance & Access Matrix Footer -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm mb-space-sm">
+<div class="flex items-center gap-2 mb-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">format_image_left</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Compliance &amp; Custody Integrity</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
+      Zero-Knowledge Encryption Standard &amp; DIFC Data Protection Compliance (Law No. 5 of 2020).
+    </p>
+<div class="bg-surface-container-lowest p-2.5 rounded-lg flex items-start gap-2.5">
+<span class="material-symbols-outlined text-outline text-[18px] shrink-0 mt-0.5">water_drop</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-relaxed">
+<strong class="font-semibold text-primary">Digital Watermarking Notice:</strong> All exports automatically append authorized recipient identifier <span class="font-tabular-figure font-medium text-primary">(EMR-004)</span> and timestamped cryptographic hashes to prevent unauthorized distribution.
+      </p>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for search feedback and tactile touch
+  const searchInput = document.querySelector('input[type="text"]');
+  if (searchInput) {
+    searchInput.addEventListener('focus', () => {
+      searchInput.parentElement.classList.add('scale-[1.01]');
+    });
+    searchInput.addEventListener('blur', () => {
+      searchInput.parentElement.classList.remove('scale-[1.01]');
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.03)]" data-active-classes="text-secondary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined">dashboard</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="portfolio" href="#"><span class="material-symbols-outlined">pie_chart</span><span class="font-label-sm text-label-sm mt-0.5">Portfolio</span></a><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="governance" href="#"><span class="material-symbols-outlined">how_to_vote</span><span class="font-label-sm text-label-sm mt-0.5">Governance</span></a><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="alerts" href="#"><span class="material-symbols-outlined">notifications_active</span><span class="font-label-sm text-label-sm mt-0.5">Alerts</span></a><a class="flex flex-col items-center justify-center w-14 h-11 text-on-surface-variant hover:text-on-surface transition-colors" data-path="account" href="#"><span class="material-symbols-outlined">account_balance</span><span class="font-label-sm text-label-sm mt-0.5">Account</span></a></div></nav></body></html>
