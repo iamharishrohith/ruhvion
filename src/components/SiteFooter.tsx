@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { FourPointStar } from "./RuhvionMark";
+import { Reveal } from "./MotionPrimitives";
 import { SITE_CONFIG } from "@/lib/ruhvion-data";
 
 export function SiteFooter() {
@@ -9,7 +10,7 @@ export function SiteFooter() {
 
   return (
     <footer className="bg-gallery">
-      <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-20">
+      <Reveal className="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-20" y={12} duration={0.45}>
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-5 space-y-4">
             <Link href="/" className="inline-flex items-center text-ink" aria-label="RUHVION Home">
@@ -111,7 +112,7 @@ export function SiteFooter() {
           <p>© {year} RUHVION. All rights reserved.</p>
           <p>Response time: {SITE_CONFIG.responseSla}</p>
         </div>
-      </div>
+      </Reveal>
     </footer>
   );
 }

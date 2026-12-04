@@ -8,7 +8,9 @@ import {
   ArrowUpRight,
   AlertCircle,
 } from "lucide-react";
+import { AnimatePresence, motion } from "motion/react";
 import { DIVISIONS, SITE_CONFIG, type DivisionId } from "@/lib/ruhvion-data";
+import { RUHVION_EASE, Reveal } from "./MotionPrimitives";
 
 interface DualEnquirySectionProps {
   defaultDivision?: DivisionId;
@@ -99,7 +101,7 @@ export function DualEnquirySection({
       className="bg-paper py-20 sm:py-28"
     >
       <div className="mx-auto max-w-5xl space-y-8 px-5 sm:px-8 sm:space-y-10">
-        <div className="max-w-2xl space-y-3">
+        <Reveal className="max-w-2xl space-y-3" y={14} duration={0.48}>
           <h2
             id="enquire-heading"
             className="text-3xl font-semibold tracking-[-0.04em] text-ink sm:text-4xl"
@@ -111,242 +113,270 @@ export function DualEnquirySection({
               ? "Choose WhatsApp for a quick message or send a detailed email enquiry."
               : "Choose a division and start a direct WhatsApp conversation."}
           </p>
-        </div>
+        </Reveal>
 
         <div className="space-y-6">
           {/* Channel 1: WhatsApp Direct Desk */}
-          <div className="rounded-2xl border hairline-border bg-gallery p-6 sm:p-9">
-            <div className="max-w-3xl space-y-5">
-              <div>
+          <Reveal y={16} duration={0.48}>
+            <div className="rounded-2xl border hairline-border bg-gallery p-6 transition-[border-color,box-shadow] duration-300 hover:border-ink/25 hover:shadow-[0_12px_36px_rgba(17,21,27,0.05)] sm:p-9">
+              <div className="max-w-3xl space-y-5">
+                <div>
+                  <span className="inline-flex items-center gap-2 text-lg font-medium text-ink">
+                    <MessageCircle
+                      className="w-4 h-4 text-whatsapp"
+                      strokeWidth={1.5}
+                    />
+                    WhatsApp
+                  </span>
+                </div>
+
+                <p className="text-base leading-relaxed text-ink-secondary">
+                  Choose a division and we’ll prefill the message with the right
+                  context.
+                </p>
+
+                <div className="grid grid-cols-1 gap-4 pt-1 sm:grid-cols-2">
+                  <div className="space-y-2">
+                    <label
+                      htmlFor={`wa-division-${sourcePage}`}
+                      className="block text-sm text-ink-secondary"
+                    >
+                      Select division
+                    </label>
+                    <select
+                      id={`wa-division-${sourcePage}`}
+                      value={waDivision}
+                      onChange={(e) => setWaDivision(e.target.value as DivisionId)}
+                      className="field-interactive min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink focus:border-brass focus:outline-none"
+                    >
+                      {DIVISIONS.map((d) => (
+                        <option key={d.id} value={d.id}>
+                          {d.name}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+
+                  <div className="space-y-2">
+                    <label
+                      htmlFor={`wa-note-${sourcePage}`}
+                      className="block text-sm text-ink-secondary"
+                    >
+                      Optional note
+                    </label>
+                    <input
+                      id={`wa-note-${sourcePage}`}
+                      type="text"
+                      value={waNote}
+                      onChange={(e) => setWaNote(e.target.value)}
+                      placeholder="e.g. SaaS build timeline or AEO audit"
+                      className="field-interactive min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink placeholder:text-ink-muted focus:border-brass focus:outline-none"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8 flex flex-col gap-3 border-t hairline-border pt-6 sm:flex-row sm:items-center sm:justify-between">
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="tactile-press group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-whatsapp px-7 text-base font-medium text-gallery hover:bg-action-whatsapp-hover"
+                >
+                  Open WhatsApp Enquiry
+                  <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={1.5} />
+                </a>
+                <p className="text-sm text-ink-muted">
+                  Typical response: {SITE_CONFIG.responseSla}
+                </p>
+              </div>
+            </div>
+          </Reveal>
+
+          {showEmailEnquiry && (
+          <Reveal delay={0.08} y={16} duration={0.48}>
+            <div className="rounded-2xl border hairline-border bg-gallery p-6 transition-[border-color,box-shadow] duration-300 hover:border-ink/25 hover:shadow-[0_12px_36px_rgba(17,21,27,0.05)] sm:p-9">
+              <div className="mb-6">
                 <span className="inline-flex items-center gap-2 text-lg font-medium text-ink">
-                  <MessageCircle
-                    className="w-4 h-4 text-whatsapp"
-                    strokeWidth={1.5}
-                  />
-                  WhatsApp
+                  <Mail className="w-4 h-4 text-brass" strokeWidth={1.5} />
+                  Email
                 </span>
               </div>
 
-              <p className="text-base leading-relaxed text-ink-secondary">
-                Choose a division and we’ll prefill the message with the right
-                context.
-              </p>
-
-              <div className="grid grid-cols-1 gap-4 pt-1 sm:grid-cols-2">
-                <div className="space-y-2">
-                  <label
-                    htmlFor={`wa-division-${sourcePage}`}
-                    className="block text-sm text-ink-secondary"
+              <AnimatePresence mode="wait" initial={false}>
+                {status === "success" ? (
+                  <motion.div
+                    key="success"
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -8 }}
+                    transition={{ duration: 0.28, ease: RUHVION_EASE }}
+                    className="space-y-3 rounded-xl bg-paper p-6"
                   >
-                    Select division
-                  </label>
-                  <select
-                    id={`wa-division-${sourcePage}`}
-                    value={waDivision}
-                    onChange={(e) => setWaDivision(e.target.value as DivisionId)}
-                    className="min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink focus:border-brass focus:outline-none"
-                  >
-                    {DIVISIONS.map((d) => (
-                      <option key={d.id} value={d.id}>
-                        {d.name}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div className="space-y-2">
-                  <label
-                    htmlFor={`wa-note-${sourcePage}`}
-                    className="block text-sm text-ink-secondary"
-                  >
-                    Optional note
-                  </label>
-                  <input
-                    id={`wa-note-${sourcePage}`}
-                    type="text"
-                    value={waNote}
-                    onChange={(e) => setWaNote(e.target.value)}
-                    placeholder="e.g. SaaS build timeline or AEO audit"
-                    className="min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink placeholder:text-ink-muted focus:border-brass focus:outline-none"
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-8 flex flex-col gap-3 border-t hairline-border pt-6 sm:flex-row sm:items-center sm:justify-between">
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="tactile-press inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-whatsapp px-7 text-base font-medium text-gallery hover:bg-action-whatsapp-hover"
-              >
-                Open WhatsApp Enquiry
-                <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
-              </a>
-              <p className="text-sm text-ink-muted">
-                Typical response: {SITE_CONFIG.responseSla}
-              </p>
-            </div>
-          </div>
-
-          {showEmailEnquiry && (
-          <div className="rounded-2xl border hairline-border bg-gallery p-6 sm:p-9">
-            <div className="mb-6">
-              <span className="inline-flex items-center gap-2 text-lg font-medium text-ink">
-                <Mail className="w-4 h-4 text-brass" strokeWidth={1.5} />
-                Email
-              </span>
-            </div>
-
-            {status === "success" ? (
-              <div className="space-y-3 bg-paper p-6">
-                <div className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-whatsapp/10 text-whatsapp">
-                  <Check className="w-4 h-4" strokeWidth={2} />
-                </div>
-                <h3 className="text-lg font-medium text-ink">
-                  Enquiry received
-                </h3>
-                <p className="text-base text-ink-secondary">
-                  Thank you. Our team will respond within business hours.
-                </p>
-                {traceId && (
-                  <p className="font-mono text-xs text-ink-muted">
-                    Reference: {traceId}
-                  </p>
-                )}
-                <button
-                  type="button"
-                  onClick={() => setStatus("idle")}
-                  className="tactile-press mt-2 inline-flex min-h-11 items-center rounded-full border hairline-border bg-gallery px-5 text-sm font-medium text-ink cursor-pointer"
-                >
-                  Send another brief
-                </button>
-              </div>
-            ) : (
-              <form onSubmit={handleMailSubmit} className="space-y-4" noValidate>
-                {/* Honeypot */}
-                <input
-                  type="text"
-                  name="companyWebsite"
-                  tabIndex={-1}
-                  autoComplete="off"
-                  value={companyWebsite}
-                  onChange={(e) => setCompanyWebsite(e.target.value)}
-                  className="hidden"
-                  aria-hidden="true"
-                />
-
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  <div>
-                    <label
-                      htmlFor={`mail-name-${sourcePage}`}
-                      className="mb-2 block text-sm text-ink-secondary"
+                    <div className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-whatsapp/10 text-whatsapp">
+                      <Check className="w-4 h-4" strokeWidth={2} />
+                    </div>
+                    <h3 className="text-lg font-medium text-ink">
+                      Enquiry received
+                    </h3>
+                    <p className="text-base text-ink-secondary">
+                      Thank you. Our team will respond within business hours.
+                    </p>
+                    {traceId && (
+                      <p className="font-mono text-xs text-ink-muted">
+                        Reference: {traceId}
+                      </p>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => setStatus("idle")}
+                      className="tactile-press mt-2 inline-flex min-h-11 items-center rounded-full border hairline-border bg-gallery px-5 text-sm font-medium text-ink hover:border-ink/35 cursor-pointer"
                     >
-                      Full name
-                    </label>
+                      Send another brief
+                    </button>
+                  </motion.div>
+                ) : (
+                  <motion.form
+                    key="form"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 0.2, ease: RUHVION_EASE }}
+                    onSubmit={handleMailSubmit}
+                    className="space-y-4"
+                    noValidate
+                  >
+                    {/* Honeypot */}
                     <input
-                      id={`mail-name-${sourcePage}`}
                       type="text"
-                      required
-                      value={name}
-                      onChange={(e) => setName(e.target.value)}
-                      placeholder="Aarav Mehta"
-                      className="min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink placeholder:text-ink-muted focus:border-brass focus:outline-none"
+                      name="companyWebsite"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={companyWebsite}
+                      onChange={(e) => setCompanyWebsite(e.target.value)}
+                      className="hidden"
+                      aria-hidden="true"
                     />
-                  </div>
-                  <div>
-                    <label
-                      htmlFor={`mail-email-${sourcePage}`}
-                      className="mb-2 block text-sm text-ink-secondary"
-                    >
-                      Work email
-                    </label>
-                    <input
-                      id={`mail-email-${sourcePage}`}
-                      type="email"
-                      required
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="name@company.com"
-                      className="min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink placeholder:text-ink-muted focus:border-brass focus:outline-none"
-                    />
-                  </div>
-                </div>
 
-                <div>
-                  <label
-                    htmlFor={`mail-division-${sourcePage}`}
-                    className="mb-2 block text-sm text-ink-secondary"
-                  >
-                    Division
-                  </label>
-                  <select
-                    id={`mail-division-${sourcePage}`}
-                    value={mailDivision}
-                    onChange={(e) =>
-                      setMailDivision(e.target.value as DivisionId)
-                    }
-                    className="min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink focus:border-brass focus:outline-none"
-                  >
-                    {DIVISIONS.map((d) => (
-                      <option key={d.id} value={d.id}>
-                        {d.name}
-                      </option>
-                    ))}
-                  </select>
-                </div>
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                      <div>
+                        <label
+                          htmlFor={`mail-name-${sourcePage}`}
+                          className="mb-2 block text-sm text-ink-secondary"
+                        >
+                          Full name
+                        </label>
+                        <input
+                          id={`mail-name-${sourcePage}`}
+                          type="text"
+                          required
+                          value={name}
+                          onChange={(e) => setName(e.target.value)}
+                          placeholder="Aarav Mehta"
+                          className="field-interactive min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink placeholder:text-ink-muted focus:border-brass focus:outline-none"
+                        />
+                      </div>
+                      <div>
+                        <label
+                          htmlFor={`mail-email-${sourcePage}`}
+                          className="mb-2 block text-sm text-ink-secondary"
+                        >
+                          Work email
+                        </label>
+                        <input
+                          id={`mail-email-${sourcePage}`}
+                          type="email"
+                          required
+                          value={email}
+                          onChange={(e) => setEmail(e.target.value)}
+                          placeholder="name@company.com"
+                          className="field-interactive min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink placeholder:text-ink-muted focus:border-brass focus:outline-none"
+                        />
+                      </div>
+                    </div>
 
-                <div>
-                  <label
-                    htmlFor={`mail-message-${sourcePage}`}
-                    className="mb-2 block text-sm text-ink-secondary"
-                  >
-                    Project brief
-                  </label>
-                  <textarea
-                    id={`mail-message-${sourcePage}`}
-                    rows={3}
-                    required
-                    value={message}
-                    onChange={(e) => setMessage(e.target.value)}
-                    placeholder="Share your objectives, timeline, or partnership scope..."
-                    className="w-full rounded-xl border hairline-border bg-paper px-4 py-3 text-base text-ink placeholder:text-ink-muted focus:border-brass focus:outline-none resize-none"
-                  />
-                </div>
+                    <div>
+                      <label
+                        htmlFor={`mail-division-${sourcePage}`}
+                        className="mb-2 block text-sm text-ink-secondary"
+                      >
+                        Division
+                      </label>
+                      <select
+                        id={`mail-division-${sourcePage}`}
+                        value={mailDivision}
+                        onChange={(e) =>
+                          setMailDivision(e.target.value as DivisionId)
+                        }
+                        className="field-interactive min-h-12 w-full rounded-xl border hairline-border bg-paper px-4 text-base text-ink focus:border-brass focus:outline-none"
+                      >
+                        {DIVISIONS.map((d) => (
+                          <option key={d.id} value={d.id}>
+                            {d.name}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
 
-                {status === "error" && (
-                  <div
-                    role="alert"
-                    className="flex items-center gap-2 rounded-lg border border-red-200 bg-red-50 px-3.5 py-2.5 text-xs text-red-800"
-                  >
-                    <AlertCircle className="w-4 h-4 shrink-0" />
-                    <span>{errorMsg}</span>
-                  </div>
+                    <div>
+                      <label
+                        htmlFor={`mail-message-${sourcePage}`}
+                        className="mb-2 block text-sm text-ink-secondary"
+                      >
+                        Project brief
+                      </label>
+                      <textarea
+                        id={`mail-message-${sourcePage}`}
+                        rows={3}
+                        required
+                        value={message}
+                        onChange={(e) => setMessage(e.target.value)}
+                        placeholder="Share your objectives, timeline, or partnership scope..."
+                        className="field-interactive w-full rounded-xl border hairline-border bg-paper px-4 py-3 text-base text-ink placeholder:text-ink-muted focus:border-brass focus:outline-none resize-none"
+                      />
+                    </div>
+
+                    <AnimatePresence>
+                      {status === "error" && (
+                        <motion.div
+                          role="alert"
+                          initial={{ opacity: 0, y: -4 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          exit={{ opacity: 0, y: -4 }}
+                          transition={{ duration: 0.2, ease: RUHVION_EASE }}
+                          className="flex items-center gap-2 rounded-lg border border-red-200 bg-red-50 px-3.5 py-2.5 text-xs text-red-800"
+                        >
+                          <AlertCircle className="w-4 h-4 shrink-0" />
+                          <span>{errorMsg}</span>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+
+                    <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between pt-2">
+                      <button
+                        type="submit"
+                        disabled={status === "submitting"}
+                        className="tactile-press inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-ink px-6 text-base font-medium text-gallery hover:opacity-90 disabled:opacity-60 cursor-pointer"
+                      >
+                        {status === "submitting"
+                          ? "Sending Brief..."
+                          : "Send Mail Enquiry"}
+                      </button>
+
+                      {sourcePage !== "/contact" && (
+                        <a
+                          href={mailtoFallback}
+                          className="text-xs font-mono text-ink-muted hover:text-ink underline underline-offset-4 transition-colors duration-200"
+                        >
+                          Or email {SITE_CONFIG.contactEmail}
+                        </a>
+                      )}
+                    </div>
+                  </motion.form>
                 )}
-
-                <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between pt-2">
-                  <button
-                    type="submit"
-                    disabled={status === "submitting"}
-                    className="tactile-press inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-ink px-6 text-base font-medium text-gallery hover:opacity-90 disabled:opacity-60 cursor-pointer"
-                  >
-                    {status === "submitting"
-                      ? "Sending Brief..."
-                      : "Send Mail Enquiry"}
-                  </button>
-
-                  {sourcePage !== "/contact" && (
-                    <a
-                      href={mailtoFallback}
-                      className="text-xs font-mono text-ink-muted hover:text-ink underline underline-offset-4"
-                    >
-                      Or email {SITE_CONFIG.contactEmail}
-                    </a>
-                  )}
-                </div>
-              </form>
-            )}
-          </div>
+              </AnimatePresence>
+            </div>
+          </Reveal>
           )}
         </div>
       </div>

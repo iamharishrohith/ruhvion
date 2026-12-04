@@ -4,6 +4,10 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SplashGate } from "@/components/SplashGate";
+import {
+  RuhvionMotionProvider,
+  PageTransition,
+} from "@/components/MotionPrimitives";
 import { SITE_CONFIG } from "@/lib/ruhvion-data";
 
 const redHatText = Red_Hat_Text({
@@ -71,10 +75,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${redHatText.variable} ${redHatDisplay.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-paper text-ink selection:bg-brass/15 selection:text-ink">
-        <SplashGate />
-        <SiteHeader />
-        <main className="flex-1">{children}</main>
-        <SiteFooter />
+        <RuhvionMotionProvider>
+          <SplashGate />
+          <SiteHeader />
+          <main className="flex-1">
+            <PageTransition>{children}</PageTransition>
+          </main>
+          <SiteFooter />
+        </RuhvionMotionProvider>
       </body>
     </html>
   );

@@ -77,24 +77,60 @@ p {
 
 .tactile-press {
   transition:
-    transform 150ms var(--ease-out),
-    background-color 180ms var(--ease-out),
-    border-color 180ms var(--ease-out),
-    color 180ms var(--ease-out);
+    transform 200ms var(--ease-out),
+    background-color 220ms var(--ease-out),
+    border-color 220ms var(--ease-out),
+    box-shadow 240ms var(--ease-out),
+    color 180ms var(--ease-out),
+    opacity 180ms var(--ease-out);
+}
+
+.tactile-press:hover {
+  transform: translateY(-1.5px);
 }
 
 .tactile-press:active {
-  transform: scale(0.97);
+  transform: translateY(0) scale(0.97);
+}
+
+.interactive-card {
+  transition:
+    transform 300ms var(--ease-out),
+    box-shadow 320ms var(--ease-out),
+    border-color 240ms var(--ease-out),
+    background-color 240ms var(--ease-out);
+}
+
+.interactive-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(40, 104, 232, 0.32);
+  box-shadow: 0 22px 52px rgba(17, 21, 27, 0.09);
+}
+
+.field-interactive {
+  transition:
+    border-color 200ms var(--ease-out),
+    box-shadow 200ms var(--ease-out),
+    background-color 200ms var(--ease-out);
+}
+
+.field-interactive:focus {
+  border-color: var(--accent-brass);
+  box-shadow: 0 0 0 3px var(--accent-brass-soft);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .tactile-press {
+  .tactile-press,
+  .interactive-card,
+  .field-interactive {
     transition: none;
   }
-  .tactile-press:active {
+  .tactile-press:hover,
+  .tactile-press:active,
+  .interactive-card:hover {
     transform: none;
   }
 }
