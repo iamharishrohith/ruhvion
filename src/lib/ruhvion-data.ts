@@ -143,43 +143,43 @@ export const DIVISIONS: DivisionDetail[] = [
     slug: "/holdings",
     name: "Ruhvion Holdings",
     shortTitle: "Holdings",
-    subtitle: "Major Ventures, Capital & Governance",
-    headline: "Stewardship for enduring operating enterprises.",
+    subtitle: "International Holding Group · Strategy, Governance & Ownership",
+    headline: "Building Businesses. Connecting Opportunities. Creating Lasting Value.",
     summary:
-      "Ruhvion Holdings structures, acquires, and governs core ventures across software, digital media, and commercial infrastructure.",
+      "Ruhvion Holdings brings together business interests, entrepreneurial initiatives, and specialised operating companies under a unified corporate vision.",
     directAnswer:
-      "Ruhvion Holdings is the parent corporate division of RUHVION, responsible for venture formation, strategic capital allocation, executive governance, and cross-border joint ventures.",
+      "Ruhvion Holdings is the parent corporate division of RUHVION Groups, focused on strategic business ownership, corporate governance, cross-border partnerships, and long-term value creation across its operating verticals.",
     mandate:
-      "Long-horizon venture architecture backed by shared engineering and media infrastructure.",
+      "Driven by vision. Connected through opportunity. Built for lasting value.",
     image: "/images/holdings-architecture.jpg",
     imageAlt:
       "Modern travertine and structural glass corporate atrium in crisp natural daylight",
     deliverables: [
-      "Venture formation, cap table design & equity structuring",
-      "Cross-company governance, compliance & financial oversight",
-      "Strategic joint ventures, licensing & asset acquisitions",
+      "Corporate strategy, venture formation & equity structuring",
+      "Group-level governance, accountability & operational oversight",
+      "Cross-border strategic partnerships & sustainable value creation",
     ],
-    engagementModel: "Equity Partnership / Joint Venture / Advisory Mandate",
+    engagementModel: "Corporate Partnership / Joint Venture / Governance Mandate",
     focusSectors: [
       {
-        title: "Software & AI Infrastructure",
-        detail: "Vertical SaaS, workflow automation, and applied enterprise intelligence.",
+        title: "Technology & Digital Innovation",
+        detail: "Software engineering, UI/UX, applied data systems, and Modern SEO infrastructure.",
         icon: "cpu",
       },
       {
-        title: "Digital Media & Publishing",
-        detail: "High-trust editorial networks, creative studios, and brand distribution.",
-        icon: "layers",
-      },
-      {
-        title: "B2B Commercial Operations",
-        detail: "Logistics, dispatch, and multi-entity service infrastructure.",
+        title: "Business & Enterprise Services",
+        detail: "Operational frameworks, Agile delivery governance, and commercial workflows.",
         icon: "building",
       },
       {
-        title: "Data & Search Systems",
-        detail: "Analytics platforms and Modern SEO authority assets.",
-        icon: "barChart",
+        title: "Marketing & Communications",
+        detail: "Media promotion, brand design, editorial production, and social distribution.",
+        icon: "layers",
+      },
+      {
+        title: "Investments & Strategic Ventures",
+        detail: "Joint ventures, equity partnerships, and long-horizon asset stewardship.",
+        icon: "landmark",
       },
     ],
     scopeMatrix: [
@@ -219,35 +219,35 @@ export const DIVISIONS: DivisionDetail[] = [
     methodology: [
       {
         step: "01",
-        title: "Structural Diligence",
-        detail: "Evaluate unit economics, defensible utility, and operational bottlenecks before committing capital or governance.",
+        title: "Identify Opportunities & Partnerships",
+        detail: "Evaluate meaningful business opportunities, unit economics, and strategic partnerships before committing group oversight.",
       },
       {
         step: "02",
-        title: "Infrastructure Alignment",
-        detail: "Connect the venture to RUHVION's shared software engineering, data, and media rails to compress time to market.",
+        title: "Strengthen Capabilities & Governance",
+        detail: "Connect each operating business to shared corporate governance, accountability, and specialist engineering or media capabilities.",
       },
       {
         step: "03",
-        title: "Compounding Governance",
-        detail: "Establish quarterly reporting, risk controls, and sustainable leadership cadence without bureaucratic drag.",
+        title: "Pursue Sustainable Growth",
+        detail: "Encourage operational excellence, quarterly reporting discipline, and long-term organisational value creation.",
       },
     ],
     faqs: [
       {
-        question: "What does Ruhvion Holdings focus on?",
+        question: "How does Ruhvion Holdings differ from the operating divisions?",
         answer:
-          "Ruhvion Holdings focuses on building, acquiring, and governing businesses with measurable real-world utility, supported by shared software engineering and media distribution.",
+          "Ruhvion Holdings provides parent-level strategic direction, corporate oversight, and governance, while individual operating divisions manage day-to-day technology, engineering, and media execution.",
       },
       {
-        question: "Does Ruhvion Holdings partner with external founders?",
+        question: "Does Ruhvion Holdings partner with external founders and organisations?",
         answer:
-          "Yes. We structure joint ventures and strategic partnerships with operators who bring domain expertise and want shared infrastructure, engineering, and market distribution.",
+          "Yes. We welcome conversations with entrepreneurs, investors, and strategic partners who share our focus on responsible governance and long-term value creation.",
       },
       {
-        question: "How do I propose a partnership or acquisition to Ruhvion Holdings?",
+        question: "Where does Ruhvion Holdings operate?",
         answer:
-          "Use the WhatsApp Direct Desk or Mail Brief below with 'Ruhvion Holdings' selected, outlining your sector, current traction, and proposed structure.",
+          "Ruhvion Groups connects regional capabilities and cross-border business opportunities across the United Arab Emirates and India.",
       },
     ],
   },
@@ -305,7 +305,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Design Sprint",
         cadence: "2 to 5 weeks",
         icon: "layout",
-        image: "/images/saas-ai-card.svg",
+        image: "/images/ui-ux-design.svg",
       },
       {
         capability: "Agile, Scrum & Kanban Management",
@@ -313,7 +313,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Delivery Retainer",
         cadence: "Ongoing / Bi-weekly",
         icon: "kanban",
-        image: "/images/software-infrastructure.jpg",
+        image: "/images/agile-kanban.svg",
       },
       {
         capability: "Data Analysis",
@@ -329,7 +329,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Technical Retainer",
         cadence: "Monthly",
         icon: "search",
-        image: "/images/systems-hero.jpg",
+        image: "/images/modern-seo.svg",
       },
     ],
     methodology: [
@@ -413,7 +413,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Production Retainer",
         cadence: "Weekly Output",
         icon: "film",
-        image: "/images/media-production.jpg",
+        image: "/images/video-editing.svg",
       },
       {
         capability: "Social Media",
@@ -421,7 +421,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Monthly Retainer",
         cadence: "Daily / Weekly",
         icon: "share2",
-        image: "/images/digital-analytics.jpg",
+        image: "/images/social-media.svg",
       },
       {
         capability: "Marketing Consultation",
@@ -429,7 +429,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Advisory / Workshop",
         cadence: "Bi-weekly / Monthly",
         icon: "messageSquare",
-        image: "/images/growth-hero.jpg",
+        image: "/images/marketing-consultation.svg",
       },
     ],
     methodology: [

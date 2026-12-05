@@ -211,6 +211,176 @@ export function DivisionDetailView({ division }: { division: DivisionDetail }) {
         </div>
       </section>
 
+      {division.id === "holdings" && (
+        <>
+          <section className="border-t hairline-border bg-gallery py-20 sm:py-28">
+            <div className="mx-auto max-w-7xl space-y-10 px-5 sm:px-8">
+              <div className="max-w-2xl">
+                <p className="text-xs font-medium uppercase tracking-[0.14em] text-brass">
+                  Our Business Philosophy
+                </p>
+                <h2 className="mt-2 text-3xl font-semibold tracking-[-0.04em] text-ink sm:text-4xl">
+                  One Vision. Multiple Opportunities.
+                </h2>
+              </div>
+
+              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                {[
+                  {
+                    title: "Strategic Direction",
+                    detail: "Establishing clear business objectives and long-term growth strategies.",
+                    icon: "compass" as const,
+                  },
+                  {
+                    title: "Operational Excellence",
+                    detail: "Encouraging efficient management, accountability, and continuous improvement.",
+                    icon: "shield" as const,
+                  },
+                  {
+                    title: "Innovation & Development",
+                    detail: "Recognising emerging opportunities, new technologies, and evolving markets.",
+                    icon: "cpu" as const,
+                  },
+                  {
+                    title: "Sustainable Value Creation",
+                    detail: "Building responsible business relationships and long-term organisational value.",
+                    icon: "landmark" as const,
+                  },
+                ].map((pillar) => (
+                  <article
+                    key={pillar.title}
+                    className="rounded-2xl border hairline-border bg-white p-6"
+                  >
+                    <span className="inline-flex rounded-full border hairline-border bg-parchment p-2.5 text-brass">
+                      <ServiceIcon name={pillar.icon} className="h-4 w-4" />
+                    </span>
+                    <h3 className="mt-4 text-lg font-semibold tracking-[-0.02em] text-ink">
+                      {pillar.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
+                      {pillar.detail}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          <section className="border-t hairline-border bg-paper py-20 sm:py-28">
+            <div className="mx-auto max-w-7xl space-y-12 px-5 sm:px-8">
+              <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+                <div className="space-y-4 lg:col-span-5">
+                  <p className="text-xs font-medium uppercase tracking-[0.14em] text-brass">
+                    Group Structure
+                  </p>
+                  <h2 className="text-3xl font-semibold tracking-[-0.04em] text-ink sm:text-4xl">
+                    An Integrated Ecosystem of Businesses.
+                  </h2>
+                  <p className="text-base leading-relaxed text-ink-secondary">
+                    Ruhvion Holdings provides strategic direction, capital discipline, and
+                    corporate oversight, while specialised operating divisions manage their
+                    respective technical and media activities independently.
+                  </p>
+                </div>
+
+                <div className="space-y-3 lg:col-span-7">
+                  {[
+                    {
+                      tier: "01 · Parent Group",
+                      title: "RUHVION GROUPS",
+                      detail: "Unified corporate vision, ownership governance, and long-term stewardship.",
+                    },
+                    {
+                      tier: "02 · Executive Oversight",
+                      title: "Corporate Strategy & Group Management",
+                      detail: "Capital allocation, risk controls, accountability, and cross-border alliances.",
+                    },
+                    {
+                      tier: "03 · Operating Divisions",
+                      title: "Tech, Engineering & Modern SEO  ·  Media & Marketing",
+                      detail: "Dedicated specialist teams executing software, search, creative, and promotion mandates.",
+                    },
+                    {
+                      tier: "04 · Execution Layer",
+                      title: "Individual Business Operations",
+                      detail: "Focused client engagements, product delivery, and day-to-day commercial operations.",
+                    },
+                  ].map((level) => (
+                    <div
+                      key={level.tier}
+                      className="rounded-2xl border hairline-border bg-white p-5 sm:flex sm:items-center sm:justify-between sm:gap-6"
+                    >
+                      <div>
+                        <p className="font-mono text-xs uppercase tracking-[0.12em] text-brass">
+                          {level.tier}
+                        </p>
+                        <h3 className="mt-1 text-lg font-semibold tracking-[-0.02em] text-ink">
+                          {level.title}
+                        </h3>
+                      </div>
+                      <p className="mt-2 max-w-sm text-sm leading-relaxed text-ink-secondary sm:mt-0 sm:text-right">
+                        {level.detail}
+                      </p>
+                    </div>
+                  ))}
+                  <div className="flex flex-wrap gap-4 pt-2 text-sm font-medium">
+                    <Link href="/systems" className="inline-flex items-center gap-1.5 text-ink hover:text-brass">
+                      Tech, Engineering &amp; Modern SEO <ArrowUpRight className="h-4 w-4" />
+                    </Link>
+                    <Link href="/growth" className="inline-flex items-center gap-1.5 text-ink hover:text-brass">
+                      Media &amp; Marketing <ArrowUpRight className="h-4 w-4" />
+                    </Link>
+                  </div>
+                </div>
+              </div>
+
+              <div className="border-t hairline-border pt-12">
+                <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+                  <div className="space-y-3 lg:col-span-5">
+                    <p className="text-xs font-medium uppercase tracking-[0.14em] text-brass">
+                      International Presence
+                    </p>
+                    <h2 className="text-3xl font-semibold tracking-[-0.04em] text-ink sm:text-4xl">
+                      Connecting Markets. Expanding Possibilities.
+                    </h2>
+                    <p className="text-base leading-relaxed text-ink-secondary">
+                      Ruhvion Groups develops an internationally connected business ecosystem,
+                      bringing together regional capabilities and cross-border opportunities.
+                    </p>
+                  </div>
+                  <div className="grid gap-5 sm:grid-cols-2 lg:col-span-7">
+                    <article className="rounded-2xl border hairline-border bg-parchment p-6">
+                      <p className="font-mono text-xs uppercase tracking-[0.12em] text-brass">
+                        Middle East
+                      </p>
+                      <h3 className="mt-2 text-xl font-semibold tracking-[-0.02em] text-ink">
+                        United Arab Emirates
+                      </h3>
+                      <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
+                        Regional strategic partnerships, commercial coordination, and enterprise
+                        engagement across the Gulf market.
+                      </p>
+                    </article>
+                    <article className="rounded-2xl border hairline-border bg-parchment p-6">
+                      <p className="font-mono text-xs uppercase tracking-[0.12em] text-brass">
+                        South Asia
+                      </p>
+                      <h3 className="mt-2 text-xl font-semibold tracking-[-0.02em] text-ink">
+                        India
+                      </h3>
+                      <p className="mt-2 text-sm leading-relaxed text-ink-secondary">
+                        Engineering, product design, analytical operations, and scalable digital
+                        execution supporting group initiatives.
+                      </p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </>
+      )}
+
       <section className="bg-gallery py-20 sm:py-28">
         <div className="mx-auto max-w-7xl space-y-8 px-5 sm:px-8">
           <div className="max-w-2xl">

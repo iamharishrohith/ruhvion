@@ -1,13 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Building2, Cpu, Clapperboard, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Building2, Cpu, ChartNoAxesColumnIncreasing, MessageCircle } from "lucide-react";
 import { DIVISIONS, getWhatsAppUrl } from "@/lib/ruhvion-data";
-import { ServiceIcon } from "./ServiceIcon";
 
-const DIVISION_ICONS = {
-  holdings: Building2,
-  systems: Cpu,
-  growth: Clapperboard,
+const VISUALS = {
+  holdings: { icon: Building2, image: "/images/venture-portfolio.jpg" },
+  systems: { icon: Cpu, image: "/images/saas-ai-card.svg" },
+  growth: { icon: ChartNoAxesColumnIncreasing, image: "/images/digital-analytics.jpg" },
 } as const;
 
 export function ServiceGateway() {
@@ -29,9 +28,7 @@ export function ServiceGateway() {
 
         <div className="grid gap-5 md:grid-cols-3">
           {DIVISIONS.map((division) => {
-            const DivisionIcon = DIVISION_ICONS[division.id];
-            const previewCapabilities = division.scopeMatrix.slice(0, 4);
-            const remainingCount = division.scopeMatrix.length - previewCapabilities.length;
+            const DivisionIcon = VISUALS[division.id].icon;
 
             return (
               <article
@@ -40,7 +37,7 @@ export function ServiceGateway() {
               >
                 <div className="relative aspect-[1.48] overflow-hidden bg-parchment">
                   <Image
-                    src={division.image}
+                    src={VISUALS[division.id].image}
                     alt={division.imageAlt}
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
@@ -64,23 +61,6 @@ export function ServiceGateway() {
                   <p className="mt-3 text-sm leading-relaxed text-ink-secondary">
                     {division.summary}
                   </p>
-
-                  <ul className="mt-4 space-y-1.5 border-t hairline-border pt-4">
-                    {previewCapabilities.map((item) => (
-                      <li
-                        key={item.capability}
-                        className="flex items-center gap-2 text-xs font-medium text-ink-secondary"
-                      >
-                        <ServiceIcon name={item.icon} className="h-3.5 w-3.5 shrink-0 text-brass" />
-                        <span className="truncate">{item.capability}</span>
-                      </li>
-                    ))}
-                    {remainingCount > 0 && (
-                      <li className="pl-5 text-xs text-ink-muted">
-                        +{remainingCount} more specialist capabilities
-                      </li>
-                    )}
-                  </ul>
 
                   <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 pt-5">
                     <Link
