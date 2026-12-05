@@ -4,9 +4,9 @@ import { ArrowUpRight, Building2, Cpu, ChartNoAxesColumnIncreasing, MessageCircl
 import { DIVISIONS, getWhatsAppUrl } from "@/lib/ruhvion-data";
 
 const VISUALS = {
-  holdings: { icon: Building2, image: "/images/venture-portfolio.jpg" },
-  systems: { icon: Cpu, image: "/images/saas-ai-card.svg" },
-  growth: { icon: ChartNoAxesColumnIncreasing, image: "/images/digital-analytics.jpg" },
+  holdings: { icon: Building2, image: "/images/holdings-group-overview.svg" },
+  systems: { icon: Cpu, image: "/images/systems-overview.svg" },
+  growth: { icon: ChartNoAxesColumnIncreasing, image: "/images/growth-overview.svg" },
 } as const;
 
 export function ServiceGateway() {

@@ -151,9 +151,8 @@ export const DIVISIONS: DivisionDetail[] = [
       "Ruhvion Holdings is the parent corporate division of RUHVION Groups, focused on strategic business ownership, corporate governance, cross-border partnerships, and long-term value creation across its operating verticals.",
     mandate:
       "Driven by vision. Connected through opportunity. Built for lasting value.",
-    image: "/images/holdings-architecture.jpg",
-    imageAlt:
-      "Modern travertine and structural glass corporate atrium in crisp natural daylight",
+    image: "/images/holdings-group-overview.svg",
+    imageAlt: "A parent group connecting distinct technology, media, and investment businesses",
     deliverables: [
       "Corporate strategy, venture formation & equity structuring",
       "Group-level governance, accountability & operational oversight",
@@ -189,7 +188,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Co-founding / Majority",
         cadence: "4 to 8 weeks",
         icon: "building",
-        image: "/images/holdings-architecture.jpg",
+        image: "/images/holdings-venture-architecture.svg",
       },
       {
         capability: "Operational Governance",
@@ -197,7 +196,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Portfolio Mandate",
         cadence: "Ongoing",
         icon: "shield",
-        image: "/images/venture-portfolio.jpg",
+        image: "/images/holdings-governance.svg",
       },
       {
         capability: "Strategic Partnerships",
@@ -205,7 +204,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Joint Venture",
         cadence: "Quarterly",
         icon: "handshake",
-        image: "/images/holdings-hero.jpg",
+        image: "/images/holdings-partnerships.svg",
       },
       {
         capability: "Asset Stewardship",
@@ -213,7 +212,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Holdings Level",
         cadence: "Annual / Continuous",
         icon: "landmark",
-        image: "/images/venture-finance.jpg",
+        image: "/images/holdings-asset-stewardship.svg",
       },
     ],
     methodology: [
@@ -265,9 +264,8 @@ export const DIVISIONS: DivisionDetail[] = [
       "RUHVION's Tech & Systems division delivers end-to-end technical consultation, custom software engineering, applied problem-solving, UI/UX design, Agile/Scrum/Kanban management, data analysis, and Modern SEO (Search Every Optimization).",
     mandate:
       "Production-grade software, measurable data clarity, and technical search visibility with zero toy prototypes.",
-    image: "/images/tech-engineering.jpg",
-    imageAlt:
-      "Clean daylight engineering studio workstation displaying UI/UX wireframes and structured data analysis",
+    image: "/images/systems-overview.svg",
+    imageAlt: "A colorful software engineering workspace linking code, product interfaces, and data",
     deliverables: [
       "Tech consultation, software engineering & problem-with-solution builds",
       "UI/UX designing, Agile / Scrum / Kanban management & data analysis",
@@ -281,7 +279,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Advisory / Audit",
         cadence: "1 to 3 weeks",
         icon: "compass",
-        image: "/images/systems-hero.jpg",
+        image: "/images/tech-consultation.svg",
       },
       {
         capability: "Software Engineering",
@@ -289,7 +287,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Fixed Scope / Sprint",
         cadence: "6 to 12 weeks",
         icon: "code",
-        image: "/images/tech-engineering.jpg",
+        image: "/images/software-engineering.svg",
       },
       {
         capability: "Problem-with-Solution Tech",
@@ -297,7 +295,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Solution Sprint",
         cadence: "2 to 4 weeks",
         icon: "wrench",
-        image: "/images/software-automation.jpg",
+        image: "/images/problem-solving-tech.svg",
       },
       {
         capability: "UI/UX Designing",
@@ -321,7 +319,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Analytics Build",
         cadence: "2 to 4 weeks",
         icon: "barChart",
-        image: "/images/digital-analytics.jpg",
+        image: "/images/data-analysis.svg",
       },
       {
         capability: "Modern SEO (Search Every Optimization)",
@@ -381,9 +379,8 @@ export const DIVISIONS: DivisionDetail[] = [
       "RUHVION's Media & Marketing division executes media promotion, visual designing, video & motion editing, end-to-end social media management, and strategic marketing consultation.",
     mandate:
       "High-craft visual storytelling, disciplined social distribution, and measurable promotional reach.",
-    image: "/images/media-production.jpg",
-    imageAlt:
-      "Daylight creative studio with editing display, cinema lens, and physical brand design proofs",
+    image: "/images/growth-overview.svg",
+    imageAlt: "A colorful media studio combining video production, brand design, and social content",
     deliverables: [
       "Media promotion & targeted paid campaign execution",
       "Creative designing, video editing & motion post-production",
@@ -397,7 +394,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Campaign / Performance",
         cadence: "Continuous",
         icon: "megaphone",
-        image: "/images/growth-hero.jpg",
+        image: "/images/media-promotion.svg",
       },
       {
         capability: "Designing",
@@ -405,7 +402,7 @@ export const DIVISIONS: DivisionDetail[] = [
         engagement: "Creative Sprint",
         cadence: "Weekly / Monthly",
         icon: "palette",
-        image: "/images/media-production.jpg",
+        image: "/images/brand-design.svg",
       },
       {
         capability: "Editing",

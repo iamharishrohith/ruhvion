@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1125" fill="none">
+  <rect width="1800" height="1125" fill="#172847"/><circle cx="1440" cy="230" r="250" fill="#4AD4CB" fill-opacity=".14"/>
+  <rect x="245" y="165" width="1310" height="700" rx="34" fill="#101C31" stroke="#5470D7" stroke-width="5"/>
+  <path d="M245 270h1310" stroke="#314361" stroke-width="4"/><circle cx="305" cy="215" r="12" fill="#FF7969"/><circle cx="347" cy="215" r="12" fill="#F3BC4E"/><circle cx="389" cy="215" r="12" fill="#50D4B3"/>
+  <rect x="300" y="315" width="250" height="490" rx="20" fill="#172945"/>
+  <g fill="#7185B5"><rect x="340" y="365" width="155" height="14" rx="7"/><rect x="365" y="410" width="140" height="12" rx="6"/><rect x="365" y="448" width="125" height="12" rx="6"/><rect x="340" y="505" width="170" height="14" rx="7"/><rect x="365" y="550" width="130" height="12" rx="6"/><rect x="365" y="588" width="145" height="12" rx="6"/><rect x="340" y="645" width="150" height="14" rx="7"/><rect x="365" y="690" width="135" height="12" rx="6"/></g>
+  <rect x="590" y="315" width="900" height="490" rx="20" fill="#13223B"/>
+  <g font-family="monospace" font-size="28" font-weight="700">
+    <text x="650" y="390" fill="#55D6C2">const</text><text x="744" y="390" fill="#EAF0FF"> buildProduct = (</text><text x="1006" y="390" fill="#F7C85E">brief</text><text x="1080" y="390" fill="#EAF0FF">) =&gt; {</text>
+    <text x="690" y="450" fill="#F98B78">return</text><text x="785" y="450" fill="#EAF0FF"> solve(</text><text x="886" y="450" fill="#65C6FF">realProblems</text><text x="1055" y="450" fill="#EAF0FF">);</text>
+    <text x="650" y="510" fill="#EAF0FF">  architecture.connect(</text><text x="950" y="510" fill="#65C6FF">systems</text><text x="1055" y="510" fill="#EAF0FF">);</text>
+    <text x="650" y="570" fill="#EAF0FF">  interface.ship(</text><text x="855" y="570" fill="#F7C85E">clarity</text><text x="954" y="570" fill="#EAF0FF">);</text>
+    <text x="650" y="630" fill="#EAF0FF">  quality.check(</text><text x="850" y="630" fill="#55D6C2">everyRelease</text><text x="1022" y="630" fill="#EAF0FF">);</text>
+    <text x="650" y="690" fill="#EAF0FF">};</text>
+  </g>
+  <rect x="545" y="865" width="710" height="44" rx="18" fill="#0C1729"/><path d="M640 910v60m520-60v60M560 972h680" stroke="#7585B5" stroke-width="9" stroke-linecap="round"/>
+</svg>
