@@ -37,7 +37,15 @@ export default function HomePage() {
               <h1 className="max-w-5xl text-6xl font-semibold leading-[0.96] tracking-[-0.055em] text-ink sm:text-7xl md:text-[clamp(3.5rem,6vw,5rem)] lg:text-[clamp(5rem,7vw,7.5rem)]">
                 Move good work forward.
               </h1>
-              <div className="mt-8 flex flex-col items-start gap-6 lg:pb-2">
+              <div className="mt-7 border-l-2 border-brass pl-4">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brass">
+                  Architected by
+                </p>
+                <p className="mt-1 text-base font-semibold tracking-[-0.015em] text-ink sm:text-lg">
+                  Academicians <span className="px-1.5 font-normal text-ink-muted">/</span> Domain Experts <span className="px-1.5 font-normal text-ink-muted">/</span> IT Professionals
+                </p>
+              </div>
+              <div className="mt-7 flex flex-col items-start gap-6 lg:pb-2">
                 <p className="max-w-md text-lg leading-relaxed text-ink-secondary sm:text-xl">
                   Venture stewardship, practical software, and digital growth for
                   teams building what comes next.
