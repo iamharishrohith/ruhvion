@@ -378,6 +378,94 @@ export function DivisionDetailView({ division }: { division: DivisionDetail }) {
               </div>
             </div>
           </section>
+
+          <section className="border-t hairline-border bg-paper py-20 sm:py-28">
+            <div className="mx-auto max-w-7xl space-y-10 px-5 sm:px-8">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+                <div>
+                  <p className="text-xs font-medium uppercase tracking-[0.14em] text-brass">
+                    Leadership &amp; Governance
+                  </p>
+                  <h2 className="mt-2 text-3xl font-semibold tracking-[-0.04em] text-ink sm:text-4xl">
+                    Board of Directors
+                  </h2>
+                </div>
+                <span className="max-w-sm text-sm leading-relaxed text-ink-muted">
+                  Executive board profiles and governance mandates — revealing soon.
+                </span>
+              </div>
+
+              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {[
+                  { index: "01", role: "Board Member · Group Strategy" },
+                  { index: "02", role: "Board Member · Operations & Governance" },
+                  { index: "03", role: "Board Member · Technology & Systems" },
+                  { index: "04", role: "Board Member · Media & Growth" },
+                  { index: "05", role: "Board Member · Strategic Partnerships" },
+                ].map((director) => (
+                  <article
+                    key={director.index}
+                    aria-label={`Director ${director.index} — Revealing soon`}
+                    className="relative overflow-hidden rounded-2xl border hairline-border bg-white p-6"
+                  >
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none select-none blur-[6px] opacity-60"
+                    >
+                      <div className="flex items-center gap-4">
+                        <div className="h-14 w-14 shrink-0 rounded-full bg-gradient-to-br from-ink/20 to-ink/5" />
+                        <div className="space-y-2">
+                          <div className="h-4 w-36 rounded bg-ink/20" />
+                          <div className="h-3 w-28 rounded bg-brass/25" />
+                        </div>
+                      </div>
+                      <div className="mt-5 space-y-2">
+                        <div className="h-3 w-full rounded bg-ink/10" />
+                        <div className="h-3 w-5/6 rounded bg-ink/10" />
+                      </div>
+                    </div>
+
+                    <div className="absolute inset-0 flex flex-col justify-between bg-white/45 p-6 backdrop-blur-[2px]">
+                      <div className="flex items-center justify-between">
+                        <span className="font-mono text-xs text-ink-muted tabular-nums">
+                          {director.index}
+                        </span>
+                        <span className="rounded-full border hairline-border bg-white/95 px-3 py-1 text-xs font-medium text-ink shadow-xs">
+                          Reveal soon
+                        </span>
+                      </div>
+                      <div>
+                        <p className="text-xs font-medium uppercase tracking-[0.1em] text-brass">
+                          {director.role}
+                        </p>
+                        <p className="mt-1 text-sm font-medium text-ink">
+                          Director profile revealing soon
+                        </p>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+
+                <article className="flex min-h-[11rem] flex-col justify-between rounded-2xl border border-dashed hairline-border bg-parchment/70 p-6">
+                  <div className="flex items-center justify-between">
+                    <span className="font-mono text-xs text-ink-muted">06+</span>
+                    <span className="rounded-full border hairline-border bg-white px-3 py-1 text-xs font-medium text-brass">
+                      Expanding Board
+                    </span>
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-semibold tracking-[-0.02em] text-ink">
+                      More coming soon
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-ink-secondary">
+                      Additional board appointments and executive governance biographies will be
+                      announced here.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
         </>
       )}
 
