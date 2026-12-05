@@ -7,7 +7,8 @@ export function buildOrganizationJsonLd() {
       {
         "@type": "Organization",
         "@id": `${SITE_CONFIG.url}/#organization`,
-        name: SITE_CONFIG.name,
+        name: "RUHVION Groups",
+        alternateName: "RUHVION",
         url: SITE_CONFIG.url,
         logo: {
           "@type": "ImageObject",
@@ -16,7 +17,7 @@ export function buildOrganizationJsonLd() {
           height: 614,
         },
         description:
-          "Venture stewardship, SaaS and AI automation, and digital growth services.",
+          "RUHVION Groups brings together holdings, software, and digital growth divisions.",
         email: SITE_CONFIG.contactEmail,
         telephone: `+${SITE_CONFIG.whatsappNumber}`,
         contactPoint: {
@@ -38,7 +39,7 @@ export function buildOrganizationJsonLd() {
         ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
-          name: "RUHVION Divisions",
+          name: "RUHVION Groups Divisions",
           itemListElement: DIVISIONS.map((div, idx) => ({
             "@type": "Offer",
             position: idx + 1,
@@ -55,7 +56,8 @@ export function buildOrganizationJsonLd() {
         "@type": "WebSite",
         "@id": `${SITE_CONFIG.url}/#website`,
         url: SITE_CONFIG.url,
-        name: SITE_CONFIG.name,
+        name: "RUHVION Groups",
+        alternateName: "RUHVION",
         description:
           "Venture stewardship, SaaS and AI automation, and digital growth services.",
         publisher: {

@@ -27,22 +27,22 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "RUHVION | Venture Stewardship, Software & Digital Growth",
-    template: "%s | RUHVION",
+    default: "RUHVION Groups | Holdings, Software & Digital Growth",
+    template: "%s | RUHVION Groups",
   },
   description:
-    "RUHVION brings venture stewardship, SaaS and AI automation, and digital growth together, with search and AI discovery services for ambitious teams.",
-  applicationName: "RUHVION",
-  creator: "RUHVION",
-  publisher: "RUHVION",
+    "RUHVION Groups brings together holdings, software, and digital growth services through three specialist divisions.",
+  applicationName: "RUHVION Groups",
+  creator: "RUHVION Groups",
+  publisher: "RUHVION Groups",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: SITE_CONFIG.url,
-    siteName: "RUHVION",
-    title: "RUHVION | Venture Stewardship, Software & Digital Growth",
+    siteName: "RUHVION Groups",
+    title: "RUHVION Groups | Holdings, Software & Digital Growth",
     description:
-      "Venture stewardship, SaaS and AI automation, and digital growth services from RUHVION.",
+      "Holdings, software, and digital growth services from RUHVION Groups.",
     images: [
       {
         url: "/images/ruhvion-og.png",
@@ -54,9 +54,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "RUHVION",
+    title: "RUHVION Groups",
     description:
-      "Venture stewardship, SaaS and AI automation, and digital growth services from RUHVION.",
+      "Holdings, software, and digital growth services from RUHVION Groups.",
     images: ["/images/ruhvion-og.png"],
   },
   alternates: {

@@ -31,6 +31,9 @@ export default function HomePage() {
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_bottom,#fff_0%,transparent_6%,transparent_94%,#fff_100%)]" />
           <div className="mx-auto grid items-center gap-8 px-6 py-24 sm:px-8 md:grid-cols-12 md:gap-10 md:py-28 lg:gap-12 lg:px-12">
             <div className="md:col-span-8 lg:col-span-7">
+              <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-brass">
+                RUHVION Groups
+              </p>
               <h1 className="max-w-5xl text-6xl font-semibold leading-[0.96] tracking-[-0.055em] text-ink sm:text-7xl md:text-[clamp(3.5rem,6vw,5rem)] lg:text-[clamp(5rem,7vw,7.5rem)]">
                 Move good work forward.
               </h1>
