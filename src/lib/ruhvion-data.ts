@@ -89,8 +89,14 @@ export const SITE_CONFIG = {
     "Redefining Utility through Human-Centric Vision, Intelligence & Operational Networks.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://ruhviongroups.com",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "971566582382",
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@ruhvion.com",
+  contactEmail:
+    process.env.NEXT_PUBLIC_CONTACT_EMAIL || "management@ruhviongroups.com",
   responseSla: "Within 4 business hours",
+  socialLinks: [
+    "https://www.facebook.com/people/Ruhvion-Groups/61597096326640",
+    "https://www.instagram.com/ruhvion_groups",
+    "https://x.com/Ruhvion_Groups",
+  ],
 } as const;
 
 export function getWhatsAppUrl(message: string): string {
@@ -323,7 +329,7 @@ export const DIVISIONS: DivisionDetail[] = [
       },
       {
         capability: "Modern SEO (Search Every Optimization)",
-        deliverable: "Technical SEO, AEO, GEO, AIO, SXO & LLMO — schema graphs, Core Web Vitals & AI discoverability",
+        deliverable: "Technical SEO, AEO, GEO, AIO, SXO & LLMO - schema graphs, Core Web Vitals & AI discoverability",
         engagement: "Technical Retainer",
         cadence: "Monthly",
         icon: "search",
@@ -351,7 +357,7 @@ export const DIVISIONS: DivisionDetail[] = [
       {
         question: "What is Modern SEO (Search Every Optimization)?",
         answer:
-          "Modern SEO unifies traditional technical SEO with AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO, SXO, and LLMO under one engineering discipline — ensuring your site is fast, schema-structured, and discoverable across Google and AI answer engines.",
+          "Modern SEO unifies traditional technical SEO with AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO, SXO, and LLMO under one engineering discipline - ensuring your site is fast, schema-structured, and discoverable across Google and AI answer engines.",
       },
       {
         question: "Why are UI/UX, Agile Management, and Data Analysis in the Tech division?",
@@ -519,4 +525,34 @@ export const CASE_STUDIES: CaseStudy[] = [
 
 export function getDivisionById(id: DivisionId): DivisionDetail {
   return DIVISIONS.find((d) => d.id === id) ?? DIVISIONS[0];
+}
+
+export function getCapabilitySlug(capability: string): string {
+  return capability
+    .replace(/\s*\([^)]*\)/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+export function getCapabilityBySlug(
+  divisionId: DivisionId,
+  slug: string
+): { division: DivisionDetail; capability: ScopeRow } | null {
+  const division = getDivisionById(divisionId);
+  const capability = division.scopeMatrix.find(
+    (row) => getCapabilitySlug(row.capability) === slug
+  );
+  return capability ? { division, capability } : null;
+}
+
+export function getCaseStudySlug(title: string): string {
+  return title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+export function getCaseStudyBySlug(slug: string): CaseStudy | null {
+  return CASE_STUDIES.find((c) => getCaseStudySlug(c.title) === slug) ?? null;
 }

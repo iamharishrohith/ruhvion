@@ -1,12 +1,27 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { SITE_CONFIG } from "@/lib/ruhvion-data";
+import { SITE_CONFIG } from "./lib/ruhvion-data";
 
 const rateWindowMs = 60_000;
 const maxRequestsPerWindow = 15;
 const ipHits = new Map<string, { count: number; resetAt: number }>();
 
 export function proxy(request: NextRequest) {
+  const host = (request.headers.get("host") || "").toLowerCase().split(":")[0];
+
+  // Canonical host redirect: www.ruhviongroups.com -> ruhviongroups.com
+  if (host === "www.ruhviongroups.com") {
+    const target = new URL(request.url);
+    target.protocol = "https:";
+    target.host = "ruhviongroups.com";
+    return NextResponse.redirect(target, 308);
+  }
+
   const response = NextResponse.next();
+
+  // Prevent preview/workers.dev subdomains from being indexed as duplicate sites
+  if (host.endsWith(".workers.dev") || host.endsWith(".pages.dev")) {
+    response.headers.set("X-Robots-Tag", "noindex, nofollow");
+  }
 
   // Security headers across all routes
   response.headers.set("X-Content-Type-Options", "nosniff");
@@ -49,5 +64,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"],
+  matcher: ["/((?!_next/static|_next/image|favicon.ico|world/|fonts/|images/).*)"],
 };

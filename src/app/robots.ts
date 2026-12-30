@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_CONFIG } from "@/lib/ruhvion-data";
+import { SITE_CONFIG } from "../lib/ruhvion-data";
 
 export default function robots(): MetadataRoute.Robots {
   const aiAndSearchAgents = [
