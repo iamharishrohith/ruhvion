@@ -1,12 +1,12 @@
 {
-  "name": "ruhvion",
+  "name": "ruhvion-building",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "build": "opennextjs-cloudflare build",
     "build:next": "next build",
-    "dev": "next dev",
-    "start": "next start",
+    "dev": "next dev -p 4350",
+    "start": "next start -p 4350",
     "lint": "eslint",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
@@ -15,23 +15,21 @@
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.20.19",
-    "lucide-react": "^1.83.0",
-    "motion": "^14.14.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "resend": "^6.41.0",
+    "three": "^0.187.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
-    "tailwindcss": "4.3.3",
     "typescript": "^5",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.169.1",
+    "@types/three": "^0.187.0"
   }
 }
