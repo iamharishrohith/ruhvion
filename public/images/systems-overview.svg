@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1125" fill="none">
+  <rect width="1800" height="1125" fill="#2677BA"/><circle cx="1430" cy="210" r="240" fill="#87F2E0" fill-opacity=".25"/>
+  <rect x="185" y="180" width="885" height="650" rx="34" fill="#111F39" stroke="#91A8FF" stroke-width="6"/>
+  <path d="M185 285h885" stroke="#394D78" stroke-width="4"/><circle cx="245" cy="230" r="13" fill="#FF7C62"/><circle cx="287" cy="230" r="13" fill="#FFCA52"/><circle cx="329" cy="230" r="13" fill="#45D6B7"/>
+  <g font-family="monospace" font-size="32" font-weight="700"><text x="260" y="390" fill="#5EE0CC">&lt;product</text><text x="460" y="390" fill="#F7C64D">builtFor</text><text x="590" y="390" fill="#F4F7FF">=</text><text x="625" y="390" fill="#FF8D79">"people"</text><text x="760" y="390" fill="#5EE0CC">/&gt;</text><text x="300" y="475" fill="#B3A6FF">function</text><text x="435" y="475" fill="#F4F7FF">makeSystemsClear() {</text><text x="350" y="545" fill="#62D9F2">design</text><text x="450" y="545" fill="#F4F7FF">+ engineering + data;</text><text x="300" y="620" fill="#B3A6FF">return</text><text x="400" y="620" fill="#FFCA52">useful</text><text x="500" y="620" fill="#F4F7FF">;</text><text x="300" y="695" fill="#F4F7FF">}</text></g>
+  <rect x="510" y="830" width="250" height="38" rx="16" fill="#172641"/><path d="M635 870v95M420 965h430" stroke="#C5D4FF" stroke-width="12" stroke-linecap="round"/>
+  <rect x="1170" y="225" width="445" height="540" rx="32" fill="#F7FAFF"/>
+  <rect x="1215" y="270" width="355" height="220" rx="22" fill="#E7ECFF"/><path d="M1265 435 1330 360l65 50 75-95 55 120h-260Z" fill="#5572DF"/><circle cx="1480" cy="330" r="28" fill="#FFBE43"/>
+  <rect x="1215" y="530" width="355" height="16" rx="8" fill="#445FD1"/><rect x="1215" y="565" width="275" height="12" rx="6" fill="#AAB8EE"/><rect x="1215" y="592" width="320" height="12" rx="6" fill="#AAB8EE"/><rect x="1215" y="640" width="150" height="68" rx="34" fill="#1FB69F"/>
+  <path d="M1080 505h80m-35-35 35 35-35 35" stroke="#FFD15C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

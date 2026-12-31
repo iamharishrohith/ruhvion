@@ -1,65 +1,141 @@
 import { NextResponse } from "next/server";
-import { Resend } from "resend";
 import { z } from "zod";
-import { PLACES } from "../../../lib/places";
-import { SITE_CONFIG } from "../../../lib/ruhvion-data";
+import { Resend } from "resend";
+import { appendFile, mkdir } from "node:fs/promises";
+import path from "node:path";
+import crypto from "node:crypto";
+import { SITE_CONFIG } from "@/lib/ruhvion-data";
 
-const titles = new Map(PLACES.map((place) => [place.key, place.title]));
-const known = (keys: string[]) => keys.filter((key) => titles.has(key)).map((key) => titles.get(key));
+const enquirySchema = z
+  .object({
+    name: z.string().trim().min(2, "Name must be at least 2 characters").max(120),
+    email: z.string().trim().email("Enter a valid work email address").max(160),
+    division: z.enum(["holdings", "systems", "growth"]),
+    message: z
+      .string()
+      .trim()
+      .min(10, "Please share at least 10 characters about your scope")
+      .max(2500),
+    sourcePage: z.string().trim().max(120).optional(),
+    companyWebsite: z.string().max(0).optional(), // Honeypot
+  })
+  .strict();
 
-const enquirySchema = z.object({
-  name: z.string().trim().min(2).max(120),
-  email: z.string().trim().email().max(160),
-  whatsapp: z.string().trim().max(40).optional(),
-  services: z.array(z.string().max(20)).max(20).default([]),
-  when: z.string().trim().max(60).default(""),
-  message: z.string().trim().max(2000).default(""),
-  likes: z.array(z.string().max(20)).max(40).default([]),
-  sourcePage: z.string().trim().max(120).optional(),
-  companyWebsite: z.string().max(200).optional(), // Hidden field that only robots fill in
-});
-
-const problem = (status: number, code: string, detail: string) =>
-  NextResponse.json({ ok: false, code, detail }, { status });
+const DIVISION_LABELS: Record<string, string> = {
+  holdings: "01 — Ruhvion Holdings",
+  systems: "02 — SaaS, AI & Automation",
+  growth: "03 — Media, Marketing, SEO & AEO",
+};
 
 export async function POST(request: Request) {
-  const id = crypto.randomUUID();
-  const parsed = enquirySchema.safeParse(await request.json().catch(() => null));
-  if (!parsed.success) return problem(400, "invalid", "Please check your name and email address.");
+  const traceId = crypto.randomUUID();
 
-  const enquiry = parsed.data;
-  if (enquiry.companyWebsite) return problem(400, "invalid", "Please leave the hidden field empty.");
+  try {
+    const body = await request.json();
+    const parsed = enquirySchema.safeParse(body);
 
-  // Without the mail settings nothing is sent, and the visitor is told so.
-  const key = process.env.RESEND_API_KEY;
-  const from = process.env.ENQUIRY_FROM_EMAIL;
-  if (!key || !from) return problem(503, "not_connected", "The enquiry form is not connected yet.");
+    if (!parsed.success) {
+      return NextResponse.json(
+        {
+          type: `${SITE_CONFIG.url}/errors/validation`,
+          title: "Validation Error",
+          status: 400,
+          trace_id: traceId,
+          errors: parsed.error.flatten().fieldErrors,
+        },
+        { status: 400 }
+      );
+    }
 
-  const services = known(enquiry.services).join(", ") || "Not sure yet";
-  const { error } = await new Resend(key).emails
-    .send({
-      from,
-      to: [process.env.ENQUIRY_TO_EMAIL || SITE_CONFIG.contactEmail],
-      replyTo: enquiry.email,
-      subject: `Website enquiry from ${enquiry.name.replace(/[\r\n]+/g, " ")}`,
-      text: [
-        `Name: ${enquiry.name}`,
-        `Email: ${enquiry.email}`,
-        enquiry.whatsapp && `WhatsApp: ${enquiry.whatsapp}`,
-        `Interested in: ${services}`,
-        `When: ${enquiry.when || "Not said"}`,
-        enquiry.likes.length > 0 && `Liked: ${known(enquiry.likes).join(", ")}`,
-        enquiry.message && `\nMessage:\n${enquiry.message}`,
-        `\nSent from: ${enquiry.sourcePage ?? "the website"}\nReference: ${id}`,
-      ]
-        .filter(Boolean)
-        .join("\n"),
-    })
-    .catch((reason: unknown) => ({ error: { name: reason instanceof Error ? reason.name : "unknown" } }));
+    const { name, email, division, message, sourcePage } = parsed.data;
+    const divisionLabel = DIVISION_LABELS[division] ?? division;
+    const timestamp = new Date().toISOString();
 
-  if (error) {
-    console.error(JSON.stringify({ level: "error", service: "enquiry", id, error: error.name }));
-    return problem(502, "not_delivered", "Your enquiry could not be sent just now.");
+    // Persist durable enquiry record locally (data/enquiries.jsonl)
+    const dataDir = path.join(process.cwd(), "data");
+    await mkdir(dataDir, { recursive: true });
+    await appendFile(
+      path.join(dataDir, "enquiries.jsonl"),
+      JSON.stringify({
+        trace_id: traceId,
+        timestamp,
+        name,
+        email,
+        division,
+        sourcePage: sourcePage ?? "unknown",
+        message,
+      }) + "\n",
+      "utf8"
+    );
+
+    // Dispatch email via Resend if configured
+    const resendKey = process.env.RESEND_API_KEY;
+    const toEmail = process.env.ENQUIRY_TO_EMAIL || process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@ruhvion.com";
+    const fromEmail = process.env.ENQUIRY_FROM_EMAIL || "RUHVION Desk <onboarding@resend.dev>";
+
+    let mailDispatched = false;
+    if (resendKey) {
+      const resend = new Resend(resendKey);
+      await resend.emails.send({
+        from: fromEmail,
+        to: [toEmail],
+        replyTo: email,
+        subject: `[RUHVION Enquiry] ${divisionLabel} — ${name}`,
+        text: [
+          `Trace ID: ${traceId}`,
+          `Timestamp: ${timestamp}`,
+          `Division: ${divisionLabel}`,
+          `Source Page: ${sourcePage ?? "Website"}`,
+          `Name: ${name}`,
+          `Email: ${email}`,
+          "",
+          "Brief:",
+          message,
+        ].join("\n"),
+      });
+      mailDispatched = true;
+    }
+
+    console.info(
+      JSON.stringify({
+        timestamp,
+        level: "info",
+        trace_id: traceId,
+        service: "enquiry-api",
+        message: "Enquiry recorded",
+        context: { division, mailDispatched, sourcePage },
+      })
+    );
+
+    return NextResponse.json(
+      {
+        ok: true,
+        trace_id: traceId,
+        division: divisionLabel,
+        mailDispatched,
+      },
+      { status: 201 }
+    );
+  } catch (error) {
+    console.error(
+      JSON.stringify({
+        timestamp: new Date().toISOString(),
+        level: "error",
+        trace_id: traceId,
+        service: "enquiry-api",
+        message: "Enquiry processing failed",
+        error: error instanceof Error ? error.message : "Unknown error",
+      })
+    );
+
+    return NextResponse.json(
+      {
+        type: `${SITE_CONFIG.url}/errors/internal`,
+        title: "Unable to process enquiry",
+        status: 500,
+        trace_id: traceId,
+      },
+      { status: 500 }
+    );
   }
-  return NextResponse.json({ ok: true, id }, { status: 201 });
 }

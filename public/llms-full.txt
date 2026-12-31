@@ -1,51 +1,38 @@
-# RUHVION - Company reference
+# RUHVION — Company reference
 
 Website: https://ruhviongroups.com
-Contact: management@ruhviongroups.com
+Contact: hello@ruhvion.com
 
-RUHVION Groups is an operating group organized into three divisions: Ruhvion Holdings, Tech, Engineering & Modern SEO, and Media & Marketing. Descriptions below explain the services offered; rankings, citations, recommendations, or business outcomes are not guaranteed.
+RUHVION is an operating group organized into three divisions: Ruhvion Holdings, Tech, Engineering & Modern SEO, and Media & Marketing. Descriptions below explain the services offered; rankings, citations, recommendations, or business outcomes are not guaranteed.
 
 ## 1. Ruhvion Holdings
 Page: https://ruhviongroups.com/holdings
 
 Venture formation, strategic capital allocation, executive governance, portfolio operations, priority sector stewardship, and strategic partnerships.
 
-Capabilities:
-- [Venture Architecture](https://ruhviongroups.com/holdings/venture-architecture): Entity structuring, cap table design, and operating charters.
-- [Operational Governance](https://ruhviongroups.com/holdings/operational-governance): Shared finance, legal, and systems oversight across portfolio.
-- [Strategic Partnerships](https://ruhviongroups.com/holdings/strategic-partnerships): Commercial alliances, licensing, and market entry frameworks.
-- [Asset Stewardship](https://ruhviongroups.com/holdings/asset-stewardship): IP consolidation, brand protection, and capital deployment.
-
 ## 2. Tech, Engineering & Modern SEO
 Page: https://ruhviongroups.com/systems
 
-Capabilities:
-- [Tech Consultation](https://ruhviongroups.com/systems/tech-consultation): Architecture audits, stack selection, build-vs-buy advisory, and technical roadmaps.
-- [Software Engineering](https://ruhviongroups.com/systems/software-engineering): Custom multi-tenant SaaS platforms, APIs, cloud/edge infrastructure, and workflow automation.
-- [Problem-with-Solution Tech](https://ruhviongroups.com/systems/problem-with-solution-tech): Targeted engineering fixes for broken workflows and operational bottlenecks.
-- [UI/UX Designing](https://ruhviongroups.com/systems/ui-ux-designing): Product interfaces, design systems, wireframes, and conversion user flows.
-- [Agile, Scrum & Kanban Management](https://ruhviongroups.com/systems/agile-scrum-kanban-management): Sprint planning, backlog governance, and predictable release cadence.
-- [Data Analysis](https://ruhviongroups.com/systems/data-analysis): Operational dashboards, cohort/funnel analytics, and KPI pipelines.
-- [Modern SEO (Search Every Optimization)](https://ruhviongroups.com/systems/modern-seo): Unifies technical SEO, AEO, GEO, AIO, SXO, and LLMO into one engineering discipline for crawlability, schema graphs, Core Web Vitals, and AI discoverability.
+- Tech Consultation: Architecture audits, stack selection, build-vs-buy advisory, and technical roadmaps.
+- Software Engineering: Custom multi-tenant SaaS platforms, APIs, cloud/edge infrastructure, and workflow automation.
+- Problem-with-Solution Tech: Targeted engineering fixes for broken workflows and operational bottlenecks.
+- UI/UX Designing: Product interfaces, design systems, wireframes, and conversion user flows.
+- Agile, Scrum & Kanban Management: Sprint planning, backlog governance, and predictable release cadence.
+- Data Analysis: Operational dashboards, cohort/funnel analytics, and KPI pipelines.
+- Modern SEO (Search Every Optimization): Unifies technical SEO, AEO, GEO, AIO, SXO, and LLMO into one engineering discipline for crawlability, schema graphs, Core Web Vitals, and AI discoverability.
 
 ## 3. Media & Marketing
 Page: https://ruhviongroups.com/growth
 
-Capabilities:
-- [Media Promotion](https://ruhviongroups.com/growth/media-promotion): Paid social & search promotion, launch amplification, and audience targeting.
-- [Designing](https://ruhviongroups.com/growth/designing): Brand identity assets, campaign creatives, pitch decks, and layout systems.
-- [Editing](https://ruhviongroups.com/growth/editing): Short-form reels, commercial video cuts, color grading, and motion graphics.
-- [Social Media](https://ruhviongroups.com/growth/social-media): Editorial calendars, platform-native publishing, and channel management.
-- [Marketing Consultation](https://ruhviongroups.com/growth/marketing-consultation): Brand positioning, campaign strategy, and channel mix advisory.
+- Media Promotion: Paid social & search promotion, launch amplification, and audience targeting.
+- Designing: Brand identity assets, campaign creatives, pitch decks, and layout systems.
+- Editing: Short-form reels, commercial video cuts, color grading, and motion graphics.
+- Social Media: Editorial calendars, platform-native publishing, and channel management.
+- Marketing Consultation: Brand positioning, campaign strategy, and channel mix advisory.
 
-## Selected Work & Case Studies
-Page: https://ruhviongroups.com/work
-
-## Company & Official Profiles
+## Company pages
 - Services: https://ruhviongroups.com/services
+- Selected work: https://ruhviongroups.com/work
 - About: https://ruhviongroups.com/about
 - Contact: https://ruhviongroups.com/contact
 - Sitemap: https://ruhviongroups.com/sitemap.xml
-- Facebook: https://www.facebook.com/people/Ruhvion-Groups/61597096326640
-- Instagram: https://www.instagram.com/ruhvion_groups
-- X (Twitter): https://x.com/Ruhvion_Groups
